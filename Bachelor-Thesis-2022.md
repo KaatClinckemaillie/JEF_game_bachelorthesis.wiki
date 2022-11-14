@@ -3,7 +3,7 @@ Welcome to the Bachelor Thesis Blog of Kaat & Silke!
 
 ## Team roles
 
-Silke - design focus
+Silke - design focus <br>
 Kaat - development focus
 
 ## Timesheets

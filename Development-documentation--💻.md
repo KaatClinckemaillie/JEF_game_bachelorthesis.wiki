@@ -9,8 +9,10 @@
 
 ### Inspiration
 https://www.instructables.com/Interactive-Pong-Table/
-https://projection-mapping.org/connecting/
 
+Object tracking on projections:
+https://projection-mapping.org/connecting/
+https://www.teamlab.art/w/littlepeople_table/
 
 
 ## Week 2

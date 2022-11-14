@@ -8,6 +8,8 @@ Welcome to the Bachelor Thesis Blog of Kaat & Silke!
 ## Weekly feedback
 ### Week 1
 
+<h1>Bachelor Thesis</h1>
+
 ## Team roles
 
 ## Timesheets

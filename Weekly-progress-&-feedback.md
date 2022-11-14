@@ -24,10 +24,12 @@ We gained a lot of insights from the peer to peer session
 * Little stairs or make the table lower for the kids
 * Think about how to prevent kids from staring into the beamer
 * Language problems? Important to use explainer animations instead of using text
+* Progress bar, explain game... are important! 
 * A restart button + skip intro button
 * Decoration: camera elements, film clappers, light bulbs, disco boll...
 * Ask age or level in the beginning? 
 * Rethink levels, make them more clear, when is the end of the game?
+* One peer doubted the kissing scene, will kids find it gross and not want to play?
 
 ## Feedback Coach
 * Vraag om uit te nodigen op ons project? want dan gaat die al die mails krijgen?

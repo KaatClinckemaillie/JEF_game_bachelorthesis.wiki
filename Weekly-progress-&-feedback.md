@@ -19,8 +19,6 @@
 
 ## Feedback peers
 We gained a lot of insights from the peer to peer session
-* We can not forget about sound design as well
-* Word jokes can be funny to add to the project
 * Little stairs or make the table lower for the kids
 * Think about how to prevent kids from staring into the beamer
 * Language problems? Important to use explainer animations instead of using text
@@ -29,6 +27,8 @@ We gained a lot of insights from the peer to peer session
 * Decoration: camera elements, film clappers, light bulbs, disco boll...
 * Ask age or level in the beginning? 
 * Rethink levels, make them more clear, when is the end of the game?
+* We can not forget about sound design as well
+* Word jokes can be funny to add to the project
 * One peer doubted the kissing scene, will kids find it gross and not want to play?
 
 ## Feedback Coach

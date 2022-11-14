@@ -19,6 +19,8 @@
 
 ## Feedback peers
 We gained a lot of insights from the peer to peer session
+[peer_assesment.pdf](https://github.com/KaatClinckemaillie/bachelorthesis/files/10006572/peer_assesment.pdf)
+
 * Little stairs or make the table lower for the kids
 * Think about how to prevent kids from staring into the beamer
 * Language problems? Important to use explainer animations instead of using text

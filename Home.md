@@ -5,7 +5,8 @@ Welcome to the Bachelor Thesis Blog of Kaat & Silke!
 
 ## Documentation
 
-## Feedback with our customer
+## Weekly feedback
+### Week 1
 
 ## Team roles
 

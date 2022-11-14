@@ -1,4 +1,4 @@
-# ✨ Week 1 ✨
+# Week 1 ✨
 
 ## Progress
 * Abstract concept
@@ -11,7 +11,7 @@
 * A soccer table has the potential to let 4 kids play instead of only 2
 * Personalisation: not avatar creating &#8594; give players the feeling they made their own choices
 
-# ✨ Week 2 ✨
+# Week 2 ✨
 ## Progress
 * Adjust pitch
 * 

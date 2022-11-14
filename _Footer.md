@@ -1,1 +1,1 @@
-Link to our [Miro Board](https://miro.com/app/board/uXjVPEDjeMk=/?share_link_id=725471576176)
+Blog bachelor thesis Kaat & Silke

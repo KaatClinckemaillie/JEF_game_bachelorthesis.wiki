@@ -1,4 +1,5 @@
-# Development documentation
+# Weekly progress
+
 ## Week 1
 ## Week 2
 ## Week 3
@@ -7,3 +8,4 @@
 ## Week 6
 ## Week 7
 
+# End result

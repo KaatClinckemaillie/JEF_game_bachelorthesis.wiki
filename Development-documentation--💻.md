@@ -14,12 +14,17 @@ Object tracking on projections:
 * https://projection-mapping.org/connecting/
 * https://www.teamlab.art/w/littlepeople_table/
 
-## Week 2
+Control lights with Arduino:
+* https://create.arduino.cc/projecthub/yqmt8708/how-to-control-led-brightness-539d5b
+
 Possibilities for object tracking
 * Machine learning + webcam
 * Sensors? But how can we get the position?
 
-### Game Development
+## Week 2
+
+
+### Game
 JS best option? Extra library?
 * Basic game
 * 3 different levels

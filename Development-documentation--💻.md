@@ -11,11 +11,22 @@
 https://www.instructables.com/Interactive-Pong-Table/
 
 Object tracking on projections:
-https://projection-mapping.org/connecting/
-https://www.teamlab.art/w/littlepeople_table/
-
+* https://projection-mapping.org/connecting/
+* https://www.teamlab.art/w/littlepeople_table/
 
 ## Week 2
+Possibilities for object tracking
+* Machine learning + webcam
+* Sensors? But how can we get the position?
+
+### Game Development
+JS best option? Extra library?
+* Basic game
+* 3 different levels
+* first time needs to have some information / instruction
+* restart / stop button, skip button (video)
+* 3 (or 5) different levels
+
 ## Week 3
 ## Week 4
 ## Week 5

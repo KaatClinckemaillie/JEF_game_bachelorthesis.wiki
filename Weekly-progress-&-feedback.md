@@ -39,8 +39,9 @@ We gained a lot of insights from the peer to peer session
 
 ## Feedback Jef
 Questions <br>
-* hoe hard mag de tafel zijn om te verplaatsen?
+* hoe zwaar mag de tafel zijn? (om te verplaatsen)
 * taalproblemen kinderen?
+* Beamer? Webcam? Wifi? Computer?
 
 # to do week 14nov - 21 nov
 <img width="320" alt="Screenshot 2022-11-14 at 16 58 59" src="https://user-images.githubusercontent.com/91378430/201706465-e7ca4034-355a-4b5d-ba73-eae823177e2c.png">

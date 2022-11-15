@@ -5,6 +5,9 @@ Link to our [Miro Board](https://miro.com/app/board/uXjVPEDjeMk=/?share_link_id=
 ## Team roles
 
 Silke - design focus <br>
-Kaat - development focus
+Kaat - development focus <br>
+
+<br>
+coach - Wouter Verweerder
 
 ## Timesheets

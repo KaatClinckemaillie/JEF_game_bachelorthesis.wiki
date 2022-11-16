@@ -32,6 +32,16 @@ JS best option? Extra library?
 * restart / stop button, skip button (video)
 * 3 (or 5) different levels
 
+### Experiments
+Try out with ultrasonic sensor to track position <br />
+<img src="https://user-images.githubusercontent.com/90979031/202233629-e9ef3e27-51a8-46df-94e2-3bfd12f0dd7b.jpeg" width="500">
+
+
+
+
+
+
+
 ## Week 3
 ## Week 4
 ## Week 5

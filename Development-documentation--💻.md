@@ -23,6 +23,18 @@ Possibilities for object tracking
 
 ## Week 2
 
+### Projection
+* Beamer above the table? -> a lot of cast shadow ---
+* Beamer under the table? -> no cast shadows +++ (but need to find the right fabric to project on) 
+* We also thought about using screens, but that becomes more difficult since the soccer table will have a fixed size.
+
+<img height="250" alt="sketch projection" src="https://user-images.githubusercontent.com/90979031/202303064-22cd9a91-8a19-486d-afec-fc535b798c87.jpg"> <br/>
+
+Good fabrics for "REAR PROJECTION":
+* Scrim
+* Fiber
+https://www.gastage.com/fabrics/projection-fabrics
+
 
 ### Game
 JS best option? Extra library?
@@ -33,9 +45,13 @@ JS best option? Extra library?
 * 3 (or 5) different levels
 
 ### Experiments
+<img height="250" alt="sketch ultrasonic sensor" src="https://user-images.githubusercontent.com/90979031/202303077-5abb4b7d-4484-4f2a-97e9-2c13a5bd2a07.jpg"> <br />
 Try out with ultrasonic sensor to track position <br />
-<img src="https://user-images.githubusercontent.com/90979031/202233629-e9ef3e27-51a8-46df-94e2-3bfd12f0dd7b.jpeg" width="500">
+<img alt="single sensor" src="https://user-images.githubusercontent.com/90979031/202233629-e9ef3e27-51a8-46df-94e2-3bfd12f0dd7b.jpeg" width="400"> <br/>
 
+Multiple Sensors:<br />
+<img alt="multiple sensors code" height="250" alt="image" src="https://user-images.githubusercontent.com/90979031/202303501-c6dce557-652f-40ab-a0b6-fdd7963cc4fd.png">
+<img alt="multiple sensors" height="250" alt="image" src="https://user-images.githubusercontent.com/90979031/202303744-70fb1590-3a26-4c60-af65-8decb9279c08.jpg">
 
 
 

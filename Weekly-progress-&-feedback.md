@@ -1,3 +1,4 @@
+***
 # Week 1 ✨
 
 ## Progress
@@ -11,6 +12,8 @@
 * A soccer table has the potential to let 4 kids play instead of only 2
 * Personalisation: not avatar creating &#8594; give players the feeling they made their own choices
 
+
+***
 # Week 2 ✨
 ## Progress
 * Adjust pitch
@@ -35,7 +38,11 @@ We gained a lot of insights from the peer to peer session
 * One peer doubted the kissing scene, will kids find it gross and not want to play?
 
 ## Feedback Coach
-* Vraag om uit te nodigen op ons project? want dan gaat die al die mails krijgen?
+* Frame voor de projector of werken met projectie lang onderen of werken met scherm
+* Ma 19 december oefenpresentatie
+* Zo snel mogelijk fysieke stukken verzamelen
+* Secret life of components Tim Hunkin bekijken
+* Planning nog eens overlopen
 
 ## Feedback Jef
 Questions <br>
@@ -44,14 +51,35 @@ Questions <br>
 * Material: Beamer? Webcam? Wifi? Computer?
 * Beamer moet van bovenaf projecteren, is hier materiaal voor?
 
-## Feedback Expert
+## Feedback Expert 17 nov
+### Feedback Kim
+Peetjes gaan ofwel abstract en flashy moeten zijn ofwel net heel karaktervol
+1. Zoek referentiemateriaal
+> * Lunapark, tuin, online
+> * Game salad, lego
+2. Geen woorden
+> * exaggerating in brainstorm
+> * Met geluid werken: yes, phew, eeugheugheeuu
+> * Als ik verlies wat gebeurt er? 
+> * Kinderen mogen niet falen! Alleen dat ze het nog beter kunnen doen 
+3. Storytelling
+> * Hoe brengen we het verhaal van de camera man, licht, materiaal aan bod?
+<br>
+
+
+
+### Feedback Wouter
 Remarks <br>
 * Kritisch verschillende mogelijkheden vergelijken
 * Ultrasonic sensor mss iets te fragiel, ook eens met 4 sensoren testen
 * Ook verschillende ultrasonic sensoren vergelijken
+* Een lijst met pro's en cons maken per sensor type
+* Gotron in Gent, adar fruit resellers in België, Maxbotics afstand sensoren
 
 # to do week 14nov - 21 nov
 <img width="320" alt="Screenshot 2022-11-14 at 16 58 59" src="https://user-images.githubusercontent.com/91378430/201706465-e7ca4034-355a-4b5d-ba73-eae823177e2c.png">
 <img width="287" alt="Screenshot 2022-11-14 at 16 59 30" src="https://user-images.githubusercontent.com/91378430/201706565-8fa6c296-3702-4a5b-ac42-bfb1726d6b50.png">
 
 
+***
+# Week 3 ✨

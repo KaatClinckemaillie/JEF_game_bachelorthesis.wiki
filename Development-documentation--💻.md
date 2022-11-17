@@ -47,6 +47,11 @@ JS best option? Extra library?
 ### Position tracking
 
 #### Possibilities
+| Tech  | Price | Documentation | Pro | Con |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| Ultrasonic sensor <img width="100" src="https://user-images.githubusercontent.com/90979031/202437248-c7e5a2c4-5aaf-405a-8f92-95bb9acdacdb.png">
+| Content Cell  | 
+| Content Cell  | Content Cell  |
 
 #### Ultrasonic Sensor
 **PROS**

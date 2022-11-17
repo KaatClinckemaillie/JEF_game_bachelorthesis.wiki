@@ -44,13 +44,20 @@ JS best option? Extra library?
 * restart / stop button, skip button (video)
 * 3 (or 5) different levels
 
-### Experiments
-<img height="250" alt="sketch ultrasonic sensor" src="https://user-images.githubusercontent.com/90979031/202303077-5abb4b7d-4484-4f2a-97e9-2c13a5bd2a07.jpg"> <br />
-Try out with ultrasonic sensor to track position <br />
-<img alt="single sensor" src="https://user-images.githubusercontent.com/90979031/202233629-e9ef3e27-51a8-46df-94e2-3bfd12f0dd7b.jpeg" width="400"> <br/>
+### Position tracking
 
-Multiple Sensors:<br />
-<img alt="multiple sensors code" height="250" alt="image" src="https://user-images.githubusercontent.com/90979031/202303501-c6dce557-652f-40ab-a0b6-fdd7963cc4fd.png">
+#### Possibilities
+
+#### Ultrasonic Sensor
+**PROS**
+* small 
+
+**CONS**
+* small 
+
+Experiment:   
+<img height="250" alt="sketch ultrasonic sensor" src="https://user-images.githubusercontent.com/90979031/202303077-5abb4b7d-4484-4f2a-97e9-2c13a5bd2a07.jpg">
+<img alt="single sensor" src="https://user-images.githubusercontent.com/90979031/202233629-e9ef3e27-51a8-46df-94e2-3bfd12f0dd7b.jpeg" height="250">
 <img alt="multiple sensors" height="250" alt="image" src="https://user-images.githubusercontent.com/90979031/202303744-70fb1590-3a26-4c60-af65-8decb9279c08.jpg">
 
 

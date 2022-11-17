@@ -44,6 +44,12 @@ Questions <br>
 * Material: Beamer? Webcam? Wifi? Computer?
 * Beamer moet van bovenaf projecteren, is hier materiaal voor?
 
+## Feedback Expert
+Remarks <br>
+* Kritisch verschillende mogelijkheden vergelijken
+* Ultrasonic sensor mss iets te fragiel, ook eens met 4 sensoren testen
+* Ook verschillende ultrasonic sensoren vergelijken
+
 # to do week 14nov - 21 nov
 <img width="320" alt="Screenshot 2022-11-14 at 16 58 59" src="https://user-images.githubusercontent.com/91378430/201706465-e7ca4034-355a-4b5d-ba73-eae823177e2c.png">
 <img width="287" alt="Screenshot 2022-11-14 at 16 59 30" src="https://user-images.githubusercontent.com/91378430/201706565-8fa6c296-3702-4a5b-ac42-bfb1726d6b50.png">

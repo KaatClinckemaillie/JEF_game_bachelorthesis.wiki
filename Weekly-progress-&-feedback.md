@@ -50,6 +50,18 @@ Questions <br>
 * taalproblemen kinderen?
 * Material: Beamer? Webcam? Wifi? Computer?
 * Beamer moet van bovenaf projecteren, is hier materiaal voor?
+Feedback <br>
+* In het begin moeilijkheid kiezen -> hard mode, easy...
+* Met zo weinig mogelijk woorden uitleggen, geen lange zinnen (trek hier, start...)
+* Door stem ondersteund, stem die instructies geeft
+* Een reset knop om het spel te herstarten verstopt in een van de speelobjecten
+* Skip knop begin scene is heel belangrijk inderdaad
+Materiaal <br>
+* Budget -> offertes opvragen
+* Later moeten we de minimum specificaties computer doorgeven
+* Er zijn 3 formaten van schermen met ingebouwde speakers
+* Beamer 4200 lumen, nooit onder 3500 lumen
+
 
 ## Feedback Expert 17 nov
 ### Feedback Kim

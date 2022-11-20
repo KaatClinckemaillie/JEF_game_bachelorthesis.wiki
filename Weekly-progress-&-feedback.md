@@ -16,8 +16,12 @@
 ***
 # Week 2 ✨
 ## Progress
-* Adjust pitch
-* 
+* Sensors: test, experiment, comparison
+* Character sketches
+* Updated planning
+* Design direction is more refined
+* Wireframes
+* Gameplay adjusted
 
 
 ## Feedback peers

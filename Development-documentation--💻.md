@@ -82,7 +82,29 @@ JS best option? Extra library?
 
 
 ## Week 3
+Deze week experimenteerde ik vooral met OpenFrameworks en game-development in c++. 
+Structuur game:
+1. Introductie
+>  Video screen: after input, start intro video  
+>  Game screen: make sure focus is on video screen, light up skip button
+2. Start
+>  Video screen: lights out, black screen  
+>  Game screen: let users pick leven, light up level buttons
+3. Game
+>  Video screen: after each level, different video  
+>  Game screen: game with three levels (after each, light bulb lights up)
+4. End
+>  Video screen: show end video  
+>  Game screen: message Congrats!
+
+links: ...  
+Test met 4 sensoren:
+
 ## Week 4
+Test met 4 sensoren op echte voetbaltafel:
+experiment throw lens
+
+
 ## Week 5
 ## Week 6
 ## Week 7

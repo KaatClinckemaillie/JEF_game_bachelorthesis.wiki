@@ -92,20 +92,18 @@ Remarks <br>
 * Een lijst met pro's en cons maken per sensor type
 * Gotron in Gent, adar fruit resellers in België, Maxbotics afstand sensoren
 
-# to do week 14nov - 21 nov
-<img width="320" alt="Screenshot 2022-11-14 at 16 58 59" src="https://user-images.githubusercontent.com/91378430/201706465-e7ca4034-355a-4b5d-ba73-eae823177e2c.png">
-<img width="287" alt="Screenshot 2022-11-14 at 16 59 30" src="https://user-images.githubusercontent.com/91378430/201706565-8fa6c296-3702-4a5b-ac42-bfb1726d6b50.png">
-
-
 ***
 # Week 3 ✨
 
 ## Process
 * Preparation pitch 2
+* Contentlist
 * Experiments game design
 * Style frame kissing scene
 * Character design 'light character'
 * Purchase soccer table
+* techstack
+* development basics game
 
 ## Feedback Peers & docenten pitch 2
 * Fysieke knoppen zeker stevig genoeg

@@ -99,3 +99,45 @@ Remarks <br>
 
 ***
 # Week 3 ✨
+
+## Process
+* Preparation pitch 2
+* Experiments game design
+* Style frame kissing scene
+* Character design 'light character'
+* Purchase soccer table
+
+## Feedback Peers & docenten pitch 2
+* Fysieke knoppen zeker stevig genoeg
+* Stijl tafel + stijl mannetje -> zorg dat het meer overeen komt
+* Onderkant tafel goed afschermen
+* Tijdslimiet? oneindig?
+* Eens kijken naar kinderen aan een voetbaltafel
+* Wat doet het lichtmannetje precies? geeft die uitleg of staat hij er gewoon bij?
+* Electron?
+
+
+
+
+## Feedback Coach
+* Animaties met AI voor character, stablediffusion
+* Testing in week 5 is heel belangrijk
+* Merge clickable prototype met installatie
+* Jury: test of end result met target audience gaat heel belangrijk zijn, daar kunnen we veel punten mee scoren
+
+
+## Feedback Jef
+* Algemene zaken over facturatie besproken
+* Waar gaat het tv scherm staan? zodat de andere kinderen het zien of net niet?
+
+
+
+***
+# Week 4 ✨
+## Process
+## Feedback Coach
+* Maakt dat uit dat het proces in de wiki in het nederlands is?
+
+
+## Feedback Jef
+* Rechten op muziek?

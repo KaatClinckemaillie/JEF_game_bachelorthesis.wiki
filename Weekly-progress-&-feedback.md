@@ -135,7 +135,11 @@ Remarks <br>
 ## Process
 ## Feedback Coach
 * Maakt dat uit dat het proces in de wiki in het nederlands is?
+* 3d dinges
 
 
 ## Feedback Jef
 * Rechten op muziek?
+* alles echt zo uitleggen met geluid ondersteuning
+
+

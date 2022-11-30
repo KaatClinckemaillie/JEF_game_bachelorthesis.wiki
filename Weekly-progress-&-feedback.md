@@ -171,6 +171,8 @@ Remarks <br>
 
 ### Feedback Cami
 ### Feedback Wouter
+* Ok that project only runs local?
+* Beter om de knoppen gewoon te linken aan het toetsenbord? Of is met ofSerial beter?
 
 
 

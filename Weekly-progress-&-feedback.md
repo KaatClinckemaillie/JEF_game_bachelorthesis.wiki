@@ -134,13 +134,28 @@ Remarks <br>
 # Week 4 ✨
 ## Process
 ## Feedback Coach
-* Maakt dat uit dat het proces in de wiki in het nederlands is?
-* 3d dinges
-* hoe gedetailleerd moet ons process verslag zijn?
+* De wiki pagina nog omzetten naar het Engels
+* Ideeën voor 3D printen: bibliotheek Kortrijk, Brugge MAM, Gent fablab
+* Met mdf platen en een lasercutter werken ter vervanging van de 3D printer kan ook 
+* Zeker ook feedback bij Cami & Wouter boeken niet enkel bij Frederic & Ellen, er staan nog tijdsslots open
+* Firmatar: kan een help zijn voor seriële communicatie
+* 60% jury & 40% voortraject -> testing wordt heel belangrijk volgende week
+* Voor de testing goed kijken naar de deliverables, clickable mock-up...
+* Oefenpresentatie op 19/12 met andere groepen op campus
+* Wekelijkse reflectieverslagen beter invullen
 
 
 ## Feedback Jef
-* Rechten op muziek?
-* alles echt zo uitleggen met geluid ondersteuning
+**Rechten op muziek**
+* We moeten goed opletten met de rechten omtrent muziek
+* Soms heb je idd maar een periode gratis, soms mag je het niet op Youtube zetten ...
+* Ze laten zelf muziek ook maken en betalen ter plaatste Sabam
+* Musicarchive voor een klein bedrag muziek
+<br>
+* Audiovisuele ondersteuning is belangrijk, maar zie waar het nuttig / overbodig is
+* Specificaties computer doorgegeven, mag ook een mac-mini zijn
+* Jef vroeg zich af of we gaan testen; even verduidelijking gegeven over onze plannen omtrent testen, 
+* Goed op voorhand vragen voorbereiden voor de kinderen (kusscene reactie, snappen ze het spel...)
+
 
 

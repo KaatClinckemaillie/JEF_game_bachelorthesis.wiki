@@ -151,7 +151,8 @@ Remarks <br>
 
 
 ## Feedback Jef
-**Rechten op muziek**
+**Rechten op muziek** 
+<br>
 * We moeten goed opletten met de rechten omtrent muziek
 * Soms heb je idd maar een periode gratis, soms mag je het niet op Youtube zetten ...
 * Ze laten zelf muziek ook maken en betalen ter plaatste Sabam

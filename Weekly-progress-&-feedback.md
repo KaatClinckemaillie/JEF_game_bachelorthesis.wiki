@@ -157,5 +157,9 @@ Remarks <br>
 * Jef vroeg zich af of we gaan testen; even verduidelijking gegeven over onze plannen omtrent testen, 
 * Goed op voorhand vragen voorbereiden voor de kinderen (kusscene reactie, snappen ze het spel...)
 
+## Expert loket
+### Feedback Frederic
+* Joysticks & sliders plugin is betalend maar misschien handig voor de kusscene
+* Character animator gaat heel handig zijn voor lichtmannetje
 
 

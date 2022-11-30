@@ -133,6 +133,11 @@ Remarks <br>
 ***
 # Week 4 ✨
 ## Process
+* Kusscene uitgewerkt
+* 
+
+
+
 ## Feedback Coach
 * De wiki pagina nog omzetten naar het Engels
 * Ideeën voor 3D printen: bibliotheek Kortrijk, Brugge MAM, Gent fablab
@@ -158,8 +163,20 @@ Remarks <br>
 * Goed op voorhand vragen voorbereiden voor de kinderen (kusscene reactie, snappen ze het spel...)
 
 ## Expert loket
+### Feedback Ellen
 ### Feedback Frederic
 * Joysticks & sliders plugin is betalend maar misschien handig voor de kusscene
 * Character animator gaat heel handig zijn voor lichtmannetje
 
+### Feedback Cami
+### Feedback Wouter
 
+
+
+
+***
+# Week 5 ✨
+
+## Progress
+## Feedback Coach
+## Feedback Jef

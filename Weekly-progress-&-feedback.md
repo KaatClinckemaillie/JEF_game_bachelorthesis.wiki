@@ -152,12 +152,12 @@ Remarks <br>
 
 ## Feedback Jef
 **Rechten op muziek** 
-<br>
+<br/>
 * We moeten goed opletten met de rechten omtrent muziek
 * Soms heb je idd maar een periode gratis, soms mag je het niet op Youtube zetten ...
 * Ze laten zelf muziek ook maken en betalen ter plaatste Sabam
 * Musicarchive voor een klein bedrag muziek
-<br>
+<br/>
 * Audiovisuele ondersteuning is belangrijk, maar zie waar het nuttig / overbodig is
 * Specificaties computer doorgegeven, mag ook een mac-mini zijn
 * Jef vroeg zich af of we gaan testen; even verduidelijking gegeven over onze plannen omtrent testen, 

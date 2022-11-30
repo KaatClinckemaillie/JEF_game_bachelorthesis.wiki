@@ -136,6 +136,7 @@ Remarks <br>
 ## Feedback Coach
 * Maakt dat uit dat het proces in de wiki in het nederlands is?
 * 3d dinges
+* hoe gedetailleerd moet ons process verslag zijn?
 
 
 ## Feedback Jef

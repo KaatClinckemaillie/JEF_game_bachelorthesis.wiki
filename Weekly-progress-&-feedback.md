@@ -178,7 +178,7 @@ Remarks <br>
 * De ogen storen, kleinere bolletjes
 * Armen zijn té spaghetti
 * Kan ook groter handje zijn zonder armen
-**Decoratie bak**
+**Decoratie bak** <br>
 --
 * Volplakken vond ze een heel leuk idee
 * Volplakken doen we niet meer door dat de bak vol is

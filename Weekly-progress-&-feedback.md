@@ -162,21 +162,52 @@ Remarks <br>
 * Specificaties computer doorgegeven, mag ook een mac-mini zijn
 * Jef vroeg zich af of we gaan testen; even verduidelijking gegeven over onze plannen omtrent testen, 
 * Goed op voorhand vragen voorbereiden voor de kinderen (kusscene reactie, snappen ze het spel...)
-
+  
 ## Expert loket
 ### Feedback Ellen
+**Kusscene**
+* Meer diepte in de characters: extra schaduwen, randjes schaduw, voorbeeldje ellen
+* Oogjes: meer insteken, andere kleur, bruin of totaal andere kleur
+* Achtergrond: werken met texturen, schaduwen op de achtergrond, textuur in het haar gradient
+* Achtergrond: suggestie van diepte, er is daar iets, hartjes in de stukjes
+* Kleurtje vestje donkerder zodat gezicht er meer uitkomt
+* Stop motion stijl gaat goed werken voor de spelanimaties, maar minder voor kusscene
+**Lichtmannetje**
+* De ogen storen, kleinere bolletjes
+* Armen zijn té spaghetti
+* Kan ook groter handje zijn zonder armen
+**Decoratie bak**
+* Volplakken vond ze een heel leuk idee
+* Volplakken doen we niet meer door dat de bak vol is
+* Idee van de actieklepper is heel leuk
+* Werken met krijtverf
+  
 ### Feedback Frederic
 * Joysticks & sliders plugin is betalend maar misschien handig voor de kusscene
 * Character animator gaat heel handig zijn voor lichtmannetje
+* 25fps of 30fps is deelbaar door 2 -> adjustment layer "posterise time effect"
+* Kijken naar game interfaces in het algemeen
+* Flashy animaties is the way to go voor de doelgroep
+* 3 naar binnen, paf 2, jaagde lines openschuiven, als de 3 opkomt dat de achtergrond ermee uitgeduwd wordt
+* Bounces, vergroten, exploderen
+* Kussen -> tempo
 
+  
 ### Feedback Cami
+
 ### Feedback Wouter
-* Ok that project only runs local?
-* Beter om de knoppen gewoon te linken aan het toetsenbord? Of is met ofSerial beter?
-
-
-
-
+* Ok that project only runs local -> oke
+* Werken met release run: werkt sneller, betere performance, beter om te delen met klant, data map is genoeg voor de klant
+* Indienen: wat in de my apps folder zit
+* Vermijden via serieel, key press event is inderdaad veel makkelijker, vanaf 2 richtingen wel serieel
+* Eerst alle load en dan pas videos in gang steken, nog niet allemaal op play zetten in setup functie
+* Met shiftregister werken -> meer functies met minder pinnetjes arduino
+* Arduino kapot: met de vn en ground pin een batterij op zetten dan werkt hij met de code die erop staat
+* kleine spelanimaties van een seconde -> werken met png of jpeg sequence
+* Eens bepaalde zaken in een apart projectje checken
+* Lamp relais: met glue gun lijm op de lampen zodat je jezelf niet elektrocuteert
+* apart breadboard om vast te solideren
+  
 ***
 # Week 5 ✨
 

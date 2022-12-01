@@ -80,7 +80,7 @@ Peetjes gaan ofwel abstract en flashy moeten zijn ofwel net heel karaktervol
 > * Kinderen mogen niet falen! Alleen dat ze het nog beter kunnen doen 
 3. Storytelling
 > * Hoe brengen we het verhaal van de camera man, licht, materiaal aan bod?
-<br>
+--
 
 
 
@@ -152,12 +152,12 @@ Remarks <br>
 
 ## Feedback Jef
 **Rechten op muziek** 
-<br/>
+--
 * We moeten goed opletten met de rechten omtrent muziek
 * Soms heb je idd maar een periode gratis, soms mag je het niet op Youtube zetten ...
 * Ze laten zelf muziek ook maken en betalen ter plaatste Sabam
 * Musicarchive voor een klein bedrag muziek
-<br/>
+--
 * Audiovisuele ondersteuning is belangrijk, maar zie waar het nuttig / overbodig is
 * Specificaties computer doorgegeven, mag ook een mac-mini zijn
 * Jef vroeg zich af of we gaan testen; even verduidelijking gegeven over onze plannen omtrent testen, 
@@ -165,6 +165,7 @@ Remarks <br>
   
 ## Expert loket
 ### Feedback Ellen
+
 **Kusscene**
 * Meer diepte in de characters: extra schaduwen, randjes schaduw, voorbeeldje ellen
 * Oogjes: meer insteken, andere kleur, bruin of totaal andere kleur
@@ -172,12 +173,13 @@ Remarks <br>
 * Achtergrond: suggestie van diepte, er is daar iets, hartjes in de stukjes
 * Kleurtje vestje donkerder zodat gezicht er meer uitkomt
 * Stop motion stijl gaat goed werken voor de spelanimaties, maar minder voor kusscene
+--
 **Lichtmannetje**
-  
 * De ogen storen, kleinere bolletjes
 * Armen zijn té spaghetti
 * Kan ook groter handje zijn zonder armen
 **Decoratie bak**
+--
 * Volplakken vond ze een heel leuk idee
 * Volplakken doen we niet meer door dat de bak vol is
 * Idee van de actieklepper is heel leuk

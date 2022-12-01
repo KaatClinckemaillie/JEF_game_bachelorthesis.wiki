@@ -173,6 +173,7 @@ Remarks <br>
 * Kleurtje vestje donkerder zodat gezicht er meer uitkomt
 * Stop motion stijl gaat goed werken voor de spelanimaties, maar minder voor kusscene
 **Lichtmannetje**
+  
 * De ogen storen, kleinere bolletjes
 * Armen zijn té spaghetti
 * Kan ook groter handje zijn zonder armen
@@ -190,10 +191,26 @@ Remarks <br>
 * Flashy animaties is the way to go voor de doelgroep
 * 3 naar binnen, paf 2, jaagde lines openschuiven, als de 3 opkomt dat de achtergrond ermee uitgeduwd wordt
 * Bounces, vergroten, exploderen
-* Kussen -> tempo
+* Kussen -> tempo even naar beneden, rustpunt, nadien terug flashy spel animaties
+* Lampjes die in het begin continu flikkeren, als ze volledig branden begint de scene en dan valt het de scene echt uit en is het niet gewoon zo plots pauze, na explosie -> lampjes kapot
+* Voor test-moment mock up in Photoshop maken
+* Als het spel gelukt is -> op kickertafel animatie van link naar scherm om de aandacht weer op het scherm te vesigen
+* Muziek: artslist, premium beat, music find
+* Muziek is belangrijk maar maakt of breekt het project niet
+
 
   
 ### Feedback Cami
+* Tekst + icoon bij skip knop "sla over"
+* Lichtmannetje op het einde van de kus scene eerst op het scherm en dat hij dan wandelt naar de project of zegt van "koek koek ik zit hier" zodat je de kinderen begeleid naar waar ze moeten kijken
+* Hoe luid moet de installatie staan? kinderen maken lawaai maar mag ook niet andere installaties storen
+* Goede prototype, clickable mock-up voor de testing volgende week
+* Cami vindt het goed dat er veel licht en geluid is en kleine animaties bij alles wat gebeurd
+* Hoe gaan de kinderen weten waar ze moeten staan in het begin?
+* Verschil tussen levels / modes
+* Modes: de ballen komen sneller / levels: aantal ballen tegelijk, flikkeren, contrast
+* Hoe meer we kunnen brengen op de testing hoe beter, moet zeker nog niet allemaal samen hangen, a/b testing
+* Alles best testen voor de jury, best zeggen van we hebben het getest en daar kunnen we idd in verder gaan maar tijdsgebrek dan zeggen van ja niet getest door tijd
 
 ### Feedback Wouter
 * Ok that project only runs local -> oke

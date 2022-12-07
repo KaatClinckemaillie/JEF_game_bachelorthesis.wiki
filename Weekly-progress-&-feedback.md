@@ -233,7 +233,10 @@ Remarks <br>
 
 ## Progress
 ## Feedback Coach
+*vragen of we beamer in de krokus mogen gebruiken op jet
 
 ## Feedback Jef
 vragen
 * Artlist licentie oke?
+* box? geluid uit tv
+

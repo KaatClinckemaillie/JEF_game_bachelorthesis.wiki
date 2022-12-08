@@ -286,9 +286,15 @@ vragen
 ### Feedback Wouter & Koen
 * Voorzie back-up componenten
 * Een haartje of een stofje zorgt rap voor elektrocuteren dus belangrijk
+
 ### Feedback Ellen & Griet
 * **Zeggen op jury waarom kusscene en waarom licht, dat was nu niet helemaal duidelijk**
 * Ik weet niet of het goed is slecht is de tijd, waarom niet met medailles werken? Superkusser, megateam
+* meer lijnen in de figuren, U oog meisje als het toe is
+* Veel tijd maar -> verschillende karakters, andere kussers
+* sterretjes rond hoofd, op achtergrond
+* Wow 20/30 + medaille
+
 
 ### Wat we zeker meenemen van de testing
 * Tussen elk level de flikkering pas starten nadat de lamp brandt en de flikkering langer laten duren
@@ -296,3 +302,4 @@ vragen
 * Aantal spelers ergens zetten? Zien hoe kinderen reageren
 * Het score bord anders aanpakken
 * Werken met een loader animatie om het spel opnieuw te starten
+* per level andere win animatie?

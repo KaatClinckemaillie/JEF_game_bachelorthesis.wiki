@@ -295,6 +295,20 @@ vragen
 * sterretjes rond hoofd, op achtergrond
 * Wow 20/30 + medaille
 
+### Feedback Frederic
+* Mask tekenen bij countdown
+* Doic rigid software (learning curve, gratis)
+* Rubberhose ($45, easy learning)
+* 1 shot staan & camera dichter
+* 2e shot vanaf midden
+* Close up shot van het gezicht
+* Of oog animatie die open en dicht gaat, mega ingezoomd op haar
+* Explosie met vuurwerk op het einde
+* Meer speken op gevoel & muziek dan puur animatie
+* Achtergrond aan een tafel -> zitten voor een picnic -> alle twee op een stoel -> veel makkelijker om te animeren
+* In het raam van een diner naar binnen kijken -> dan vervaagt de wereld als je inzoomt
+* Intentie bepalen zonder perfecte motion
+
 
 ### Wat we zeker meenemen van de testing
 * Tussen elk level de flikkering pas starten nadat de lamp brandt en de flikkering langer laten duren
@@ -303,3 +317,4 @@ vragen
 * Het score bord anders aanpakken
 * Werken met een loader animatie om het spel opnieuw te starten
 * per level andere win animatie?
+* Kus scene anders aanpakken zodat het haalbaar blijft voor te animeren

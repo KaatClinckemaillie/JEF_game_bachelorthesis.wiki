@@ -232,11 +232,67 @@ Remarks <br>
 # Week 5 ✨
 
 ## Progress
+* Animatic kusscene
+* animation countdown
+* light character animation
+* preparation testing: clickable mock up
+
+
 ## Feedback Coach
-*vragen of we beamer in de krokus mogen gebruiken op jet
+* We kunnen gebruiken maken van easing voor de afstand ipv te werken met fouten marge, dat hij smooth er naar toe gaat
+* Test met kinderen: zie dat je op voorhand wat variabelen hebt die je on the spot kan aanpassen
+  
+**Testing**
+* Alles op 1 computer tonen voor testing
+* Assignment op leho nog eens nalezen voor testing, 25% punten
+* Voorzie een fallback
+* In de eindjury ook realistische prijsberekening: echte prijs laptop, hout, licentie muziek, zaken huren,... Allemaal mooi opgelijst per categorie
 
 ## Feedback Jef
 vragen
-* Artlist licentie oke?
-* box? geluid uit tv
+* Artlist licentie is oke, kijken voor welke maand de licentie is
+* Verpakkingsmousse of elektriciteitsisolatie kan gebruikt worden tegen beschadiging sensors en stokken 
+* Lichtmannetje vinden ze tof
+* Interesse in plan van de tafel
+* Decoratie tafel? Krijtstuk oke, misschien iets extra?
+* Muziek doorsturen
+* Reserve lamp lopen
 
+## Testing
+### Tester 1
+* Lichtmannetje mag groter staan tijdens het spel
+* Superleuk spel, wijst zichzelf uit om te spelen, meteen duidelijk hoe het werkt
+* Scene van het lichtflikker mag langer, even pauze tussen de levels, aandacht is afgeleid door de felle lamp
+* Is het een knop speel het spel nog eens? Hoe kan ik opnieuw? Loading balk bijvoorbeeld gebruiken?
+### Tester 2
+* Mensen gaan misschien minder gefocust zijn op andere scherm
+* Aangeven op projectie waar kijken
+* Langer flikker scene
+### Testers 3
+* Meteen intuïtief duidelijk hoe de stokken werken
+* Meer animatie bij de score
+* 3 foute ballen of gemist? Verwoording niet helemaal duidelijk
+* Sound design gaat veel extra doen nog ook
+* Lampen zijn te fel
+### Tester 4
+* Nog extra geluid: vang met de juiste kleur de juiste bal
+* Moet je de ballen vangen of net vermijden?
+* **Aantal spelers ergens zetten?** Zien hoe de kinderen reageren
+* Leuk met de lampen die tussen elk level aangaan
+* Nog dingen opplakken? Gaat druk zijn hebben jullie alternatief?
+* Je kijkt niet naar lichtflikker door de felle lamp
+* Filmpje van lichtflikker langer en pas even nadat de lamp brandt
+
+### Feedback Wouter & Koen
+* Voorzie back-up componenten
+* Een haartje of een stofje zorgt rap voor elektrocuteren dus belangrijk
+### Feedback Ellen & Griet
+* **Zeggen op jury waarom kusscene en waarom licht, dat was nu niet helemaal duidelijk**
+* Ik weet niet of het goed is slecht is de tijd, waarom niet met medailles werken? Superkusser, megateam
+
+### Wat we zeker meenemen van de testing
+* Tussen elk level de flikkering pas starten nadat de lamp brandt en de flikkering langer laten duren
+* Zeggen op de jury waarom kus scene en waarom licht
+* Aantal spelers ergens zetten? Zien hoe kinderen reageren
+* Het score bord anders aanpakken
+* Werken met een loader animatie om het spel opnieuw te starten

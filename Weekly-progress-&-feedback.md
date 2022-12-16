@@ -318,3 +318,41 @@ vragen
 * Werken met een loader animatie om het spel opnieuw te starten
 * per level andere win animatie?
 * Kus scene anders aanpakken zodat het haalbaar blijft voor te animeren
+
+
+***
+# Week 5 ✨
+
+## Feedback coach
+* Tegen maandag goede template slides voor de proefpresentatie
+* Goed bezig met de bak
+* Graphics op de bak?
+
+## Feedback JEF
+* leg tijdens de jury ook goed de koppeling naar de doelgroep
+* Hoelang duurt het spel
+* tekstje en naam voorbereiden voor in het boekje
+* Als er iets misloopt -> back up / resetknop voorzien
+* versiering op de bak?
+* heel enthousiast over de kusscene
+
+## Feedback Expert locket
+### Feedback Frederic
+* Hulp met parallax effect en camera zoom
+* Posterize time effect van de kusscene halen
+* Bij win/ verlies animatie: een pulse effect, bibberen, shaken, met kruisjes werken 
+* Muziek tijdens het spel? JA!
+* Voor de muziek iets drum & bass achtig, trein die voortduurt, loops...
+* De bak ziet er goed uit
+* Goede ventilatie voorzien voor de bak!
+* Versiering bak? Naam op de bak zetten
+
+
+### Feedback Cami
+* Tijdens de jury ook alle deliverables overlopen
+* Code achter de hand hebben als er daarover een vraag wordt gesteld
+* Goals near & next: bv we zijn voor 90% onze goals gehaald, dit zijn onze volgende doelen
+* Test met audience ook heel belangrijk dat dat terug komt tijdens de jury
+* Behance kan je tonen op de jury, kijk eens naar het voorbeeld van bravo in de presentatie
+* 40 mensen uit het werkveld komen er naar de jury 
+

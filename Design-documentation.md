@@ -36,7 +36,8 @@ Light bulb, camera, disco ball, scene clapper...
 **Character sketches**  
 <img width="600" alt="Screenshot 2022-12-20 at 11 47 53" src="https://user-images.githubusercontent.com/91378430/208649131-ecabddb8-9a6d-48a3-858a-2ee6f7e666f9.png">
   
-[Link naar lo-fi wireframes](https://xd.adobe.com/view/27dfe626-b21c-4772-8448-c7115983c8a2-728c/grid)  
+**Link naar lo-fi wireframes**
+[klik hier](https://xd.adobe.com/view/27dfe626-b21c-4772-8448-c7115983c8a2-728c/grid)  
 
 
 ## Week 3

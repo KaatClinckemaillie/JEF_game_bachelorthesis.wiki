@@ -133,8 +133,9 @@ Remarks <br>
 ***
 # Week 4 ✨
 ## Process
-* Kusscene uitgewerkt
-* 
+* Kusscene verder uitgewerkt
+* Feedback verwerken: wireframes, characters aanpassen
+* Mock up installatie maken game voor testing
 
 
 
@@ -321,7 +322,7 @@ vragen
 
 
 ***
-# Week 5 ✨
+# Week 6 ✨
 
 ## Feedback coach
 * Tegen maandag goede template slides voor de proefpresentatie
@@ -356,3 +357,24 @@ vragen
 * Behance kan je tonen op de jury, kijk eens naar het voorbeeld van bravo in de presentatie
 * 40 mensen uit het werkveld komen er naar de jury 
 
+***
+Niet in je vinger boren en buikgriep is ook niet zo handig in de laatste week
+
+
+***
+# Week 7 ✨
+* Proefpresentatie
+* Alle details + documentatie uitwerken
+* Testing is opgeschoven naar deze week
+
+## Feedback proefpresentatie
+* In het begin speelt het karaktertje maar 1 keer af zorg dat het op loop staat
+* Hoop dat kaat meer in dept gaat gaan over development
+* Waarom open frameworks en neit unity
+* Shiftregisters en schematje arduino: toon de iteraties
+* Meer op het proces focussen
+* Wat hebben we uit dat met karton gehaald
+* Waarom die sensoren, we hebben een aantal sensoren bekeken
+* Foto van die 3D print: meer over vertellen, waarom 3D en dan hout
+* Mist meer inhoud
+* Namen en emailadressen op de eerste en laatste slide

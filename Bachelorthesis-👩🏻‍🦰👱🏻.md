@@ -8,6 +8,7 @@ Silke - design focus <br>
 Kaat - development focus <br>
 
 <br>
-coach - Wouter Verweirder
+Wouter Verweirder - coach
+
 
 ## Timesheets

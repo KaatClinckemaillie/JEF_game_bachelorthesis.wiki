@@ -323,6 +323,10 @@ vragen
 
 ***
 # Week 6 ✨
+## Process
+* Bak is geschilderd
+* Game Animaties zijn af
+* Kusscene is af
 
 ## Feedback coach
 * Tegen maandag goede template slides voor de proefpresentatie

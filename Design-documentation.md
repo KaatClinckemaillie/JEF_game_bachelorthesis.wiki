@@ -26,15 +26,22 @@ Light bulb, camera, disco ball, scene clapper...
 ## Week 2
 * Design direction is more refined
 * Character sketches
-* Updated planning
-
 * Gameplay adjusted
+* Lo-fi wireframes
 
-<img width="1330" alt="Screenshot 2022-12-20 at 10 21 24" src="https://user-images.githubusercontent.com/91378430/208630649-c9aa8ea2-c914-41e9-9e0d-b3972271348b.png">  
-<img width="1346" alt="Screenshot 2022-12-20 at 10 21 36" src="https://user-images.githubusercontent.com/91378430/208630695-8c64409a-1b96-46c0-a645-884e0c0065a9.png">  
-[Link naar lo-fi wireframes](https://xd.adobe.com/view/27dfe626-b21c-4772-8448-c7115983c8a2-728c/grid)
+**Design style game**  
+<img width="600" alt="Screenshot 2022-12-20 at 10 21 24" src="https://user-images.githubusercontent.com/91378430/208630649-c9aa8ea2-c914-41e9-9e0d-b3972271348b.png">  
+**Design style installation**  
+<img width="600" alt="Screenshot 2022-12-20 at 10 21 36" src="https://user-images.githubusercontent.com/91378430/208630695-8c64409a-1b96-46c0-a645-884e0c0065a9.png">  
+**Character sketches**  
+<img width="600" alt="Screenshot 2022-12-20 at 11 47 53" src="https://user-images.githubusercontent.com/91378430/208649131-ecabddb8-9a6d-48a3-858a-2ee6f7e666f9.png">
+  
+[Link naar lo-fi wireframes](https://xd.adobe.com/view/27dfe626-b21c-4772-8448-c7115983c8a2-728c/grid)  
+
 
 ## Week 3
+
+
 ## Week 4
 ## Week 5
 ## Week 6

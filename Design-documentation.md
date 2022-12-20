@@ -41,12 +41,52 @@ Light bulb, camera, disco ball, scene clapper...
 
 
 ## Week 3
+* Preparation pitch 2
+* Contentlist
+* Experiments game design
+* Style frame kissing scene
+* Character design 'light character'
 
+**character design light character**  
+![Uploading
+<img width="600" alt="Screenshot 2022-12-20 at 18 21 12" src="https://user-images.githubusercontent.com/91378430/208727608-fefd9c4c-54fe-4d14-a56f-4c3d7311e597.png">
+ Screenshot 2022-12-20 at 18.21.05.png…]()
+  
+**Experiments game design**  
+<img width="600" alt="Screenshot 2022-12-20 at 18 24 24" src="https://user-images.githubusercontent.com/91378430/208728217-dc6ddeac-bfb8-4471-9508-97dfe574fa87.png">  
+<img width="600" alt="Screenshot 2022-12-20 at 18 23 14" src="https://user-images.githubusercontent.com/91378430/208727990-2234c3d9-53be-4029-89b3-4e5f5b9f06e6.png">  
 
+**Style frame kissing scene**  
+<img width="600" alt="Screenshot 2022-12-20 at 18 23 52" src="https://user-images.githubusercontent.com/91378430/208728121-046d9e0e-d9f6-47cb-a4dd-6cd5b15c2651.png">
+  
+Presentatie pitch 21/11
+[presentatie.pdf](https://github.com/KaatClinckemaillie/bachelorthesis/files/10270753/presentatie.pdf)
+
+  
 ## Week 4
+* Kusscene verder uitgewerkt
+* Feedback verwerken: wireframes, characters aanpassen
+* Mock up installatie maken game voor testing
+
+
 ## Week 5
+* Animatic kusscene
+* Animation countdown
+* Light character animation
+* Preparation testing: clickable mock up
+
+
 ## Week 6
+* Bak is geschilderd
+* Game Animaties zijn af
+* Kusscene is af
+* Feedback testing verwerken
+
 ## Week 7
+* Proefpresentatie
+* Alle details + documentatie uitwerken
+* Testing is opgeschoven naar deze week
+
 
 # End result
 view Behance 

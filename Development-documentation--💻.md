@@ -5,7 +5,7 @@
 * projection mapping
 * position tracking of the sticks
 * game development
-* control light intensity (Arduino)
+* control lightbulbs (Arduino)
 
 ### Inspiration
 https://www.instructables.com/Interactive-Pong-Table/
@@ -19,7 +19,7 @@ Control lights with Arduino:
 
 Possibilities for object tracking
 * Machine learning + webcam
-* Sensors? But how can we get the position?
+* Sensors?
 
 ## Week 2
 
@@ -82,7 +82,13 @@ JS best option? Extra library?
 
 
 ## Week 3
-Deze week experimenteerde ik vooral met OpenFrameworks en game-development in c++. 
+* I experimented with OpenFrameworks and game development in c++.  
+* I also compared the different OpenFrameworks with ...... (see document)
+* I tested position tracking with 4 ultrasonic sensors
+* Test communication Arduino and OF
+* Technical analyses soccer table
+* Game structure
+
 Structuur game:
 1. Introductie
 >  Video screen: after input, start intro video  
@@ -99,14 +105,54 @@ Structuur game:
 
 links: ...  
 Test met 4 sensoren:
+zolang de sensoren ver genoeg uit elkaar staan, blijven ze goed werken, ook op langere afstand. 
+
+
+
+
+Voetbal tafel gekocht die niet stevig was, makkelijk om uit elkaar te halen, maar is te klein EN niet stevig genoeg.
+Dus besloten om toch zelf een volledige tafel te bouwen. Zal uiteindelijk werk en kosten besparen. 
+Want een stevige voetbal tafel is heel duur.
+
+
+
 
 ## Week 4
-Test met 4 sensoren op echte voetbaltafel:
 experiment throw lens
+
+Vorige week was het gelukt om de waarde van 1 sensor (Arduino) door te sturen naar de OF applicatie. De 4 sensoren samen versturen was een moeilijkere struggle. uiteindelijk is het gelukt door een string door te geven die bestaat uit de 4 waarden van de 4 sensoren.
+
+
+* onderzoeken van de verschillende mogelijkheden om video's af te spelen in openFrameworks. 
+
+* een lijst gemaakt waar allemaal rekening mee moet gehouden worden bij het maken van de voetbal tafel:
+** juiste afstand van beamer tot projectiescherm
+** frame moet achteraf in de bak kunnen geplaatst worden
+** de stokken moeten 'telescopisch' zijn en de filmrolletjes moeten over de volledige breedte kunnen rijken
+** er moet ruimte zijn voor de electronica van de Arduino
+** er moet een boordje gefreesd worden voor de plexiplaat
+** deurtje, zodat je makkelijk aan de beamer/ elektronica kunt
+
 
 
 ## Week 5
+* gaan shoppen voor de stokken voor de tafel => ikea gordijn stokken <3
+* Research ledstrip: 5v adapter voor nodig
+* Tafel goed uitgetekend, zodat het zaterdag makkelijker kan gemaakt worden
+
+
+Heel veel arduino componenten, en maar 1 arduino. Eerst wouden we dus twee arduino's gebruiken, maar na feedback bij Wouter, kregen we de tip om shift registers te proberen.
+Na wat opzoekwerk, besloten we dat dit idd een veel makkelijkere manier zal zijn.
+de shift register heeft 3 pinnen op de arduino nodig, en geeft je vervolgens 8 extra output pinnen.
+
+De shiftregister geeft je enkel extra inputs, maar aangezien we 4 knoppen hebben en 4 sensoren hebben we 8 input pinnen, dus 1 shift register ging niet voldoende zijn
+
+(schets hoe het eerst was)
+
+
 ## Week 6
+
+
 ## Week 7
 
 # End result

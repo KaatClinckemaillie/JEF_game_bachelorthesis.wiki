@@ -107,6 +107,9 @@ links: ...
 Test met 4 sensoren:
 zolang de sensoren ver genoeg uit elkaar staan, blijven ze goed werken, ook op langere afstand. 
 
+De lightbulbs met relais module:
+We willen graag grote lampen gebruiken wanneer er een nieuw level bereikt wordt. Die moeten aangesloten worden op netstroom, dus hebben we een relais module nodig.
+(filmpje / foto aansluiten relais module)
 
 
 
@@ -141,6 +144,11 @@ Vorige week was het gelukt om de waarde van 1 sensor (Arduino) door te sturen na
 * Tafel goed uitgetekend, zodat het zaterdag makkelijker kan gemaakt worden
 
 
+ledstrip uitproberen en aansluiten + implementeren in de code
+
+Probleem: Nu werken al de componenten afzonderlijk, maar het zijn er te veel om op 1 arduino aan te sluiten
+
+Oplossing:
 Heel veel arduino componenten, en maar 1 arduino. Eerst wouden we dus twee arduino's gebruiken, maar na feedback bij Wouter, kregen we de tip om shift registers te proberen.
 Na wat opzoekwerk, besloten we dat dit idd een veel makkelijkere manier zal zijn.
 de shift register heeft 3 pinnen op de arduino nodig, en geeft je vervolgens 8 extra output pinnen.
@@ -151,8 +159,30 @@ De shiftregister geeft je enkel extra inputs, maar aangezien we 4 knoppen hebben
 
 
 ## Week 6
+Er bestaan ook shift registers die je extra input pinnen geven, maar daarna vond ik een betere manier. Een manier zodat je maar 1 arduino en 1 shift register nodig had. 
+In plaats van de 4 knoppen op 4 aparte pinnen aan te sluiten, kun je de knoppen ook allemaal samen op 1 analoge pin aansluiten met behulp van weerstanden. 
+Hierdoor hebben we voldoende pinnen om de lightbulbs, knoppen, ledlampjes, ledstrip en sensoren aan te sluiten.
+Uiteindelijke schema:
+
+
+
+Voor het solderen hebben we gebruik gemaakt van .... (de componenten)
+
+
 
 
 ## Week 7
+* Al het soldeerwerk aansluiten in de tafel. ervoor gezorgd dat de componenten makkelijk vervangen kunnen worden indien nodig. Nu ziet het er nog wat chaotisch uit. in de toekomst zal ik de kabels wat meer ordenen, zodat het overzichtelijker is voor anderen.
+
+* de beamer plaatsen
+* het spel testen:
+
+* fouten die nog opgelost moeten worden in de toekomst:
+** zodra er een fout gebeurt in de communicatie tussen arduino en openframeworks, stopt de applicatie met zoeken naar nieuwe waarden voor de sensoren. Er moet dus nog een manier gezocht worden zodat de app vanzelf weer probeert verbinding te maken.
+** de ballen botsen nu niet mooi tegen de rand van het frame, posities moeten nog klein beetje aangepast worden.
+** er voor zorgen dat de bal minder flikkert, door het te laten transformeren van het ene naar het andere punt, in plaats van de positie telkens volledig te updaten
+
+
+
 
 # End result

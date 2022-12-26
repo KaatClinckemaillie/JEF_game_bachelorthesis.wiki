@@ -18,7 +18,7 @@ Different movie/ light elements glued to the table as decoration
 Light bulb, camera, disco ball, scene clapper...  
 <img width="400" alt="Screenshot 2022-12-20 at 10 25 24" src="https://user-images.githubusercontent.com/91378430/208631820-e6148890-76c1-4e44-946b-ef62945f5301.png">  
   
-**Download de slides van onze eerste pitch**
+**Download the slides of our first pitch**
 [concept.pdf](https://github.com/KaatClinckemaillie/bachelorthesis/files/10267081/concept.pdf)
 
 
@@ -36,7 +36,7 @@ Light bulb, camera, disco ball, scene clapper...
 **Character sketches**  
 <img width="600" alt="Screenshot 2022-12-20 at 11 47 53" src="https://user-images.githubusercontent.com/91378430/208649131-ecabddb8-9a6d-48a3-858a-2ee6f7e666f9.png">
   
-**Link naar lo-fi wireframes**
+**Link to lo-fi wireframes**
 [klik hier](https://xd.adobe.com/view/27dfe626-b21c-4772-8448-c7115983c8a2-728c/grid)  
 
 
@@ -73,28 +73,28 @@ Light bulb, camera, disco ball, scene clapper...
 **Style frame kissing scene**  
 <img width="600" alt="Screenshot 2022-12-20 at 18 23 52" src="https://user-images.githubusercontent.com/91378430/208728121-046d9e0e-d9f6-47cb-a4dd-6cd5b15c2651.png">
   
-Presentatie pitch 21/11
+Presentation pitch 21/11
 [presentatie.pdf](https://github.com/KaatClinckemaillie/bachelorthesis/files/10270753/presentatie.pdf)
 
   
 ## Week 4
 * Kusscene verder uitgewerkt
-* Feedback verwerken: wireframes, characters aanpassen
-* Mock up installatie maken game voor testing
+* Process feedback: wireframes, edit characters
+* Make mock up installation of the game for testing
 
 
   
-**Zoeken naar achtergrond**  
+**Looking for a background**  
 <img width="600" alt="Screenshot 2022-12-20 at 19 38 57" src="https://user-images.githubusercontent.com/91378430/208741946-f46c9eec-90b2-465a-b93c-45f8b965fed8.png">
   
-**Kleuren van characters aanpassen**  
+**Edit colours of characters**  
 <img width="420" alt="Screenshot 2022-12-20 at 19 41 55" src="https://user-images.githubusercontent.com/91378430/208742146-66019f0f-c777-4eb3-8636-1089929210cd.png">  
 <img width="600" alt="Screenshot 2022-12-20 at 19 42 02" src="https://user-images.githubusercontent.com/91378430/208742217-5bdafa16-b296-46ae-861b-2db7bb4018b8.png">  
 <img width="600" alt="Screenshot 2022-12-20 at 19 42 09" src="https://user-images.githubusercontent.com/91378430/208742244-9d603ced-289d-41f8-819c-8a57b50bad2f.png">  
 **Mock up installatie voor testing**  
 <img width="600" alt="Screenshot 2022-12-20 at 20 01 53" src="https://user-images.githubusercontent.com/91378430/208745530-6599534b-6a9f-4814-9305-313c96d80a2d.png">
 
-**3d print filmrol**  
+**3d print movie reel**  
 <img width="600" alt="Screenshot 2022-12-20 at 20 02 25" src="https://user-images.githubusercontent.com/91378430/208745613-9714a31f-ab08-4ef1-8e87-e9b47f62b831.png">  
 <img width="600" alt="Screenshot 2022-12-20 at 20 03 04" src="https://user-images.githubusercontent.com/91378430/208745796-088d4e9d-400b-49fb-9626-47d5b32b8d65.png">  
 
@@ -114,7 +114,7 @@ https://user-images.githubusercontent.com/91378430/208743463-1634a6aa-5005-43c3-
 **Lighty in character animator**  
 https://user-images.githubusercontent.com/91378430/208743742-9ba13a10-a8a4-46ff-ba2b-8602be19d12b.mov
   
-**Aanpassen score scherm**  
+**Adjust score screen**  
 <img width="600" alt="Screenshot 2022-12-20 at 19 55 37" src="https://user-images.githubusercontent.com/91378430/208744457-55ebad40-9355-4770-af12-3432c29258b8.png">
   
 **Flows testing**  
@@ -122,37 +122,37 @@ https://user-images.githubusercontent.com/91378430/208743742-9ba13a10-a8a4-46ff-
 
 
 ## Week 6
-* Bak is geschilderd
-* Game animaties zijn af
-* Kusscene is af
-* Feedback testing verwerken
+* Painted the table
+* Game animations are finished
+* Kusscene is finished
+* Implement feedback testing
 
-**Filmrolletjes met lasercutter + geschilderd**  
+**Movie reels with lasercutter + painted**  
 <img width="500" alt="Screenshot 2022-12-20 at 20 04 22" src="https://user-images.githubusercontent.com/91378430/208746232-377b98e5-8e6c-4ddb-86c1-a139cef13c91.png">
 <img width="377" alt="Screenshot 2022-12-20 at 20 04 56" src="https://user-images.githubusercontent.com/91378430/208746429-33f69ba3-186f-4b63-a599-5fb73e7795d4.png">  
 https://user-images.githubusercontent.com/91378430/208744289-6fafaca2-8916-4063-ad20-ac1e55eaf698.mp4
   
 
-**Stickers voor op de bak**  
+**Stickers for the table**  
 <img width="500" alt="Screenshot 2022-12-20 at 20 05 17" src="https://user-images.githubusercontent.com/91378430/208746542-e8640918-b68e-4a42-9426-18b75dccc3d4.png">  
 
-**Aanpassen kusscene na feedback**  
-Oude versie  
+**Adjust kusscene after feedback**  
+Old version 
 <img width="711" alt="Screenshot 2022-12-20 at 20 07 40" src="https://user-images.githubusercontent.com/91378430/208747040-6f3dac52-602e-41a6-9546-b63ee08f1645.png">
 <img width="734" alt="Screenshot 2022-12-20 at 20 07 51" src="https://user-images.githubusercontent.com/91378430/208747065-5b8b1a78-059d-4f15-990b-cbc3f65693ce.png">  
-Nieuwe versie  
+New version 
 <img width="600" alt="Screenshot 2022-12-20 at 20 06 20" src="https://user-images.githubusercontent.com/91378430/208746814-eda154f1-4fe4-48fc-aad2-d95db7933d40.png">  
 <img width="600" alt="Screenshot 2022-12-20 at 20 06 37" src="https://user-images.githubusercontent.com/91378430/208746878-11c232e1-bbfa-4e78-8f97-e1c6ffda56d2.png">  
 <img width="1182" alt="Screenshot 2022-12-20 at 20 07 11" src="https://user-images.githubusercontent.com/91378430/208746966-4376542b-fbc8-4f8b-b07b-2ce019bf2888.png">  
 
-**Bak status in week 6**  
+**Table status week 6**  
 <img width="600" alt="Screenshot 2022-12-20 at 19 57 48" src="https://user-images.githubusercontent.com/91378430/208744856-ee481b0d-35e9-4176-8003-65e7578ccb75.png">  
 
 
 ## Week 7
-* Proefpresentatie
-* Alle details + documentatie uitwerken
-* Testing is opgeschoven naar deze week
+* Test presentation
+* Working out all details + documentation
+* Testing has been moved up to this week
 
 
 # End result

@@ -42,55 +42,55 @@ We gained a lot of insights from the peer to peer session
 * One peer doubted the kissing scene, will kids find it gross and not want to play?
 
 ## Feedback Coach
-* Frame voor de projector of werken met projectie lang onderen of werken met scherm
-* Ma 19 december oefenpresentatie
-* Zo snel mogelijk fysieke stukken verzamelen
-* Secret life of components Tim Hunkin bekijken
-* Planning nog eens overlopen
+* Frame for the projector or work with projection from below or work with screen
+* Ma 19 December test presentation
+* Collect physical pieces as soon as possible
+* Secret life of components Tim Hunkin
+* Review planning and work out more in depth
 
 ## Feedback Jef
 Questions <br>
-* hoe zwaar mag de tafel zijn? (om te verplaatsen)
-* taalproblemen kinderen?
+* How heavy can the table be? (to move)
+* Language problems children?
 * Material: Beamer? Webcam? Wifi? Computer?
-* Beamer moet van bovenaf projecteren, is hier materiaal voor?
+* Beamer needs to project from above, is there any material for this?
 Feedback <br>
-* In het begin moeilijkheid kiezen -> hard mode, easy...
-* Met zo weinig mogelijk woorden uitleggen, geen lange zinnen (trek hier, start...)
-* Door stem ondersteund, stem die instructies geeft
-* Een reset knop om het spel te herstarten verstopt in een van de speelobjecten
-* Skip knop begin scene is heel belangrijk inderdaad
-Materiaal <br>
-* Budget -> offertes opvragen
-* Later moeten we de minimum specificaties computer doorgeven
-* Er zijn 3 formaten van schermen met ingebouwde speakers
-* Beamer 4200 lumen, nooit onder 3500 lumen
+* In the beginning choose difficulty game -> hard mode, easy...
+* Explain everything with as few words as possible, no long sentences (pull here, start...)
+* Voice supported, voice giving instructions
+* A reset button to restart the game hidden in one of the game objects
+* Skip button beginning scene is important
+Material <br>
+* Budget -> ask for offers
+* Later we must provide the minimum specifications computer
+* There are 3 sizes of screens with built-in speakers
+* Beamer 4200 lumens, never below 3500 lumens
 
 
 ## Feedback Expert 17 nov
 ### Feedback Kim
-Peetjes gaan ofwel abstract en flashy moeten zijn ofwel net heel karaktervol
-1. Zoek referentiemateriaal
-> * Lunapark, tuin, online
+Characters will either have to be abstract and flashy or very characterful
+1. Look for reference material
+> * Lunapark, garden, online
 > * Game salad, lego
-2. Geen woorden
+2. No words
 > * exaggerating in brainstorm
-> * Met geluid werken: yes, phew, eeugheugheeuu
-> * Als ik verlies wat gebeurt er? 
-> * Kinderen mogen niet falen! Alleen dat ze het nog beter kunnen doen 
+> * Work with sounds: yes, phew, eeugheugheeuu
+> * What will happen if I lose? 
+> * Kids must not fail! They should be able to improve
 3. Storytelling
-> * Hoe brengen we het verhaal van de camera man, licht, materiaal aan bod?
+> * How do we bring up the story of the camera man, light, material?
 --
 
 
 
 ### Feedback Wouter
 Remarks <br>
-* Kritisch verschillende mogelijkheden vergelijken
-* Ultrasonic sensor mss iets te fragiel, ook eens met 4 sensoren testen
-* Ook verschillende ultrasonic sensoren vergelijken
-* Een lijst met pro's en cons maken per sensor type
-* Gotron in Gent, adar fruit resellers in België, Maxbotics afstand sensoren
+* Critically compare different possibilities
+* Ultrasonic sensor may be a bit too fragile, also test with 4 sensors
+* Also compare different ultrasonic sensors
+* Make a list of pros and cons per sensor type.
+* Gotron in Ghent, adar fruit resellers in Belgium, Maxbotics distance sensors
 
 ***
 # Week 3 ✨
@@ -106,128 +106,127 @@ Remarks <br>
 * development basics game
 
 ## Feedback Peers & docenten pitch 2
-* Fysieke knoppen zeker stevig genoeg
-* Stijl tafel + stijl mannetje -> zorg dat het meer overeen komt
-* Onderkant tafel goed afschermen
-* Tijdslimiet? oneindig?
-* Eens kijken naar kinderen aan een voetbaltafel
-* Wat doet het lichtmannetje precies? geeft die uitleg of staat hij er gewoon bij?
+* Physical buttons definitely solid enough
+* Style table + style character -> make sure it matches more
+* Protect beamer under table well
+* Time limit? infinite?
+* Look at kids playing with a soccer table
+* What exactly does the light man do? does he explain or just stand there?
 * Electron?
 
 
 
 
 ## Feedback Coach
-* Animaties met AI voor character, stablediffusion
-* Testing in week 5 is heel belangrijk
-* Merge clickable prototype met installatie
-* Jury: test of end result met target audience gaat heel belangrijk zijn, daar kunnen we veel punten mee scoren
+* Animations with AI for character, stablediffusion
+* Testing in week 5 is very important
+* Merge clickable prototype with installation
+* Jury: test of end result with target audience will be very important, we can score a lot of points with that.
 
 
 ## Feedback Jef
-* Algemene zaken over facturatie besproken
-* Waar gaat het tv scherm staan? zodat de andere kinderen het zien of net niet?
+* General matters about billing discussed
+* Where is the TV screen going to be? Can other kids see the screen, or not?
 
 
 
 ***
 # Week 4 ✨
 ## Process
-* Kusscene verder uitgewerkt
-* Feedback verwerken: wireframes, characters aanpassen
-* Mock up installatie maken game voor testing
-
+* Kiss scene further developed
+* Processing feedback: wireframes, adapting characters
+* Mock up installation of game for testing
 
 
 ## Feedback Coach
-* De wiki pagina nog omzetten naar het Engels
-* Ideeën voor 3D printen: bibliotheek Kortrijk, Brugge MAM, Gent fablab
-* Met mdf platen en een lasercutter werken ter vervanging van de 3D printer kan ook 
-* Zeker ook feedback bij Cami & Wouter boeken niet enkel bij Frederic & Ellen, er staan nog tijdsslots open
-* Firmatar: kan een help zijn voor seriële communicatie
-* 60% jury & 40% voortraject -> testing wordt heel belangrijk volgende week
-* Voor de testing goed kijken naar de deliverables, clickable mock-up...
-* Oefenpresentatie op 19/12 met andere groepen op campus
-* Wekelijkse reflectieverslagen beter invullen
+* Convert the wiki page to English.
+* Ideas for 3D printing: library Kortrijk, Bruges MAM, Ghent fablab
+* Working with MDF plates and a laser cutter to replace the 3D printer is also possible. 
+* Definitely also book feedback with Cami & Wouter, not only with Frederic & Ellen, there are still time slots open
+* Firmatar: can be a help for serial communication
+* 60% jury & 40% preliminary phase -> testing will be very important next week
+* Before testing look carefully at deliverables, clickable mock-up....
+* Practice presentation on 19/12 with other groups on campus
+* Complete weekly reflection reports better
 
 
 ## Feedback Jef
-**Rechten op muziek** 
+**Music rights** 
 --
-* We moeten goed opletten met de rechten omtrent muziek
-* Soms heb je idd maar een periode gratis, soms mag je het niet op Youtube zetten ...
-* Ze laten zelf muziek ook maken en betalen ter plaatste Sabam
-* Musicarchive voor een klein bedrag muziek
+* We must pay close attention to the rights concerning music
+* Sometimes you only have a free period, sometimes you are not allowed to put it on Youtube ...
+* They have their own music made and pay Sabam on the spot.
+* Musicarchive for a small amount of music
 --
-* Audiovisuele ondersteuning is belangrijk, maar zie waar het nuttig / overbodig is
-* Specificaties computer doorgegeven, mag ook een mac-mini zijn
-* Jef vroeg zich af of we gaan testen; even verduidelijking gegeven over onze plannen omtrent testen, 
-* Goed op voorhand vragen voorbereiden voor de kinderen (kusscene reactie, snappen ze het spel...)
+* Audiovisual support is important, but see where it is useful / unnecessary
+* Computer specifications passed on, can also be a mac-mini
+* Jef wondered if we will test our game with children; just clarified our plans regarding testing.
+* prepare questions well in advance for the children (kissing scene reaction, do they understand the game...)
   
 ## Expert loket
 ### Feedback Ellen
 
 **Kusscene**
-* Meer diepte in de characters: extra schaduwen, randjes schaduw, voorbeeldje ellen
-* Oogjes: meer insteken, andere kleur, bruin of totaal andere kleur
-* Achtergrond: werken met texturen, schaduwen op de achtergrond, textuur in het haar gradient
-* Achtergrond: suggestie van diepte, er is daar iets, hartjes in de stukjes
-* Kleurtje vestje donkerder zodat gezicht er meer uitkomt
-* Stop motion stijl gaat goed werken voor de spelanimaties, maar minder voor kusscene
+* More depth in the characters: extra shadows, edges of shadow, example ellen
+* Eyes: need a bit more extra, different color, brown or totally different color
+* Background: work with textures, shadows on the background, texture in the hair gradient
+* Background: suggestion of depth, there is something there, some small hearts
+* Color jacket darker so that face stands out more
+* Stop motion style is going to work well for the game animations, but less so for kissing scene
 --
-**Lichtmannetje**
-* De ogen storen, kleinere bolletjes
-* Armen zijn té spaghetti
-* Kan ook groter handje zijn zonder armen
+**Lightman**
+* The eyes are disturbing, smaller eyeballs
+* Arms are too spaghetti
+* Possible solution: bigger hand without arms
   
-**Decoratie bak**
+**Decoration table**
   
-* Volplakken vond ze een heel leuk idee
-* Volplakken doen we niet meer door dat de bak vol is
-* Idee van de actieklepper is heel leuk
-* Werken met krijtverf
+* She liked the idea of putting a lot of decoration on the table
+* We don't do that anymore, because the table will be 'too big'
+* The idea of the action flap is very nice
+* Working with chalk paint
   
 ### Feedback Frederic
-* Joysticks & sliders plugin is betalend maar misschien handig voor de kusscene
-* Character animator gaat heel handig zijn voor lichtmannetje
-* 25fps of 30fps is deelbaar door 2 -> adjustment layer "posterise time effect"
-* Kijken naar game interfaces in het algemeen
-* Flashy animaties is the way to go voor de doelgroep
-* 3 naar binnen, paf 2, jaagde lines openschuiven, als de 3 opkomt dat de achtergrond ermee uitgeduwd wordt
-* Bounces, vergroten, exploderen
-* Kussen -> tempo even naar beneden, rustpunt, nadien terug flashy spel animaties
-* Lampjes die in het begin continu flikkeren, als ze volledig branden begint de scene en dan valt het de scene echt uit en is het niet gewoon zo plots pauze, na explosie -> lampjes kapot
-* Voor test-moment mock up in Photoshop maken
-* Als het spel gelukt is -> op kickertafel animatie van link naar scherm om de aandacht weer op het scherm te vesigen
-* Muziek: artslist, premium beat, music find
-* Muziek is belangrijk maar maakt of breekt het project niet
+* Joysticks & sliders plugin is paid but might come in handy for the kissing scene
+* Character animator is going to be very handy for lighting guy
+* 25fps or 30fps is divisible by 2 -> adjustment layer "posterise time effect"
+* Looking at game interfaces in general
+* Flashy animations is the way to go for the target audience
+* some tips for the countdown
+* Bounces, enlarge, explode
+* Kissing -> tempo down a bit, resting, then flashy game animations again
+* Lights that in the beginning continuously flicker, when they are fully lit the scene starts and then the scene really breaks down and it is not just so suddenly pause, after explosion -> lights break
+* For test-moment: make a mock up in Photoshop
+* If the game is successful -> on kicker table animation from projection to screen to focus attention on the screen again
+* Music: artslist, premium beat, music find
+* Music is important but does not make or break the project
 
 
   
 ### Feedback Cami
-* Tekst + icoon bij skip knop "sla over"
-* Lichtmannetje op het einde van de kus scene eerst op het scherm en dat hij dan wandelt naar de project of zegt van "koek koek ik zit hier" zodat je de kinderen begeleid naar waar ze moeten kijken
-* Hoe luid moet de installatie staan? kinderen maken lawaai maar mag ook niet andere installaties storen
-* Goede prototype, clickable mock-up voor de testing volgende week
-* Cami vindt het goed dat er veel licht en geluid is en kleine animaties bij alles wat gebeurd
-* Hoe gaan de kinderen weten waar ze moeten staan in het begin?
-* Verschil tussen levels / modes
-* Modes: de ballen komen sneller / levels: aantal ballen tegelijk, flikkeren, contrast
-* Hoe meer we kunnen brengen op de testing hoe beter, moet zeker nog niet allemaal samen hangen, a/b testing
-* Alles best testen voor de jury, best zeggen van we hebben het getest en daar kunnen we idd in verder gaan maar tijdsgebrek dan zeggen van ja niet getest door tijd
+* Text + icon at skip button "skip"
+* Light man at the end of the kiss scene first on the screen and that he then walks to the project and says "hello I am sitting here" so that you guide the children to where to look
+* How loud should the installation be? Children make noise but it should not disturb other installations.
+* Good prototype, clickable mock-up for testing next week
+* Cami likes that there is a lot of light and sound and small animations with everything that happens
+* How are the kids going to know where to stand in the beginning?
+* Difference between levels / modes
+* Modes: the balls come faster / levels: number of balls at once, flickering, contrast
+* The more we can bring to the testing the better, definitely should not all hang together yet, a/b testing
+* Testing with kids before the jury, better to say we tested it but didn't apply it yet due to time constraints, than to say we couldn't test it due to time constraints
 
 ### Feedback Wouter
-* Ok that project only runs local -> oke
-* Werken met release run: werkt sneller, betere performance, beter om te delen met klant, data map is genoeg voor de klant
-* Indienen: wat in de my apps folder zit
-* Vermijden via serieel, key press event is inderdaad veel makkelijker, vanaf 2 richtingen wel serieel
-* Eerst alle load en dan pas videos in gang steken, nog niet allemaal op play zetten in setup functie
-* Met shiftregister werken -> meer functies met minder pinnetjes arduino
-* Arduino kapot: met de vn en ground pin een batterij op zetten dan werkt hij met de code die erop staat
-* kleine spelanimaties van een seconde -> werken met png of jpeg sequence
-* Eens bepaalde zaken in een apart projectje checken
-* Lamp relais: met glue gun lijm op de lampen zodat je jezelf niet elektrocuteert
-* apart breadboard om vast te solideren
+* Ok that project only runs local -> ok
+* Work with release run: works faster, better performance, better to share with customer, data map is enough
+* Submit: what is in the my apps folder
+* Avoid via serial, key press event is indeed much easier
+* First load all the videos, play on specific event
+* tip: shift registers
+* How to reset arduino micro pro
+* small game animations of a second -> work with png or jpeg sequence
+* Check some things in a separate project
+* Relais module: glue the back of the relais with a glue gun so you do not electrocute yourself
+* Separate breadboard to solidify
   
 ***
 # Week 5 ✨
@@ -240,145 +239,151 @@ Remarks <br>
 
 
 ## Feedback Coach
-* We kunnen gebruiken maken van easing voor de afstand ipv te werken met fouten marge, dat hij smooth er naar toe gaat
-* Test met kinderen: zie dat je op voorhand wat variabelen hebt die je on the spot kan aanpassen
+* We can use easing for distance instead of working with error margin, it will be smoother
+* Test with children: see that you have some variables in advance that you can adjust on the spot 
   
 **Testing**
-* Alles op 1 computer tonen voor testing
-* Assignment op leho nog eens nalezen voor testing, 25% punten
-* Voorzie een fallback
-* In de eindjury ook realistische prijsberekening: echte prijs laptop, hout, licentie muziek, zaken huren,... Allemaal mooi opgelijst per categorie
+* Display everything on 1 computer for testing
+* Review assignment on leho before testing, 25% points
+* Provide a fallback
+* In the final jury also realistic price calculation: real price laptop, wood, license music, things rent, ... All nicely listed per category
 
 ## Feedback Jef
 vragen
-* Artlist licentie is oke, kijken voor welke maand de licentie is
-* Verpakkingsmousse of elektriciteitsisolatie kan gebruikt worden tegen beschadiging sensors en stokken 
-* Lichtmannetje vinden ze tof
-* Interesse in plan van de tafel
-* Decoratie tafel? Krijtstuk oke, misschien iets extra?
-* Muziek doorsturen
-* Reserve lamp lopen
+* Artlist license is okay, check what month the license is for
+* Packing foam or electrical insulation can be used against damaging sensors and sticks 
+* They like the lightman
+* Interested in plan of the table
+* Decoration table? Chalk piece okay, maybe something extra?
+* Forward music
+* Buy an extra lamp as backup
 
 ## Testing
 ### Tester 1
-* Lichtmannetje mag groter staan tijdens het spel
-* Superleuk spel, wijst zichzelf uit om te spelen, meteen duidelijk hoe het werkt
-* Scene van het lichtflikker mag langer, even pauze tussen de levels, aandacht is afgeleid door de felle lamp
-* Is het een knop speel het spel nog eens? Hoe kan ik opnieuw? Loading balk bijvoorbeeld gebruiken?
+* Light man may be bigger during the game
+* Super fun game, is self-explanatory to play, immediately clear how it works
+* Scene of the light flicker could be longer, take a break between levels, attention is distracted by the bright lamp
+* Is it a button play the game again? How can I play again? Use loading bar for example?
 ### Tester 2
-* Mensen gaan misschien minder gefocust zijn op andere scherm
-* Aangeven op projectie waar kijken
-* Langer flikker scene
+* People may be looking less focused at the other screen
+* Indicate on projection where to look
+* Longer flicker scene
 ### Testers 3
-* Meteen intuïtief duidelijk hoe de stokken werken
-* Meer animatie bij de score
-* 3 foute ballen of gemist? Verwoording niet helemaal duidelijk
-* Sound design gaat veel extra doen nog ook
-* Lampen zijn te fel
+* Immediately intuitively clear how the sticks work
+* More animation when scoring
+* 3 wrong balls or missed? Not quite clear at final score
+* Sound design is going to do a lot more too
+* Lights are too bright
 ### Tester 4
-* Nog extra geluid: vang met de juiste kleur de juiste bal
-* Moet je de ballen vangen of net vermijden?
-* **Aantal spelers ergens zetten?** Zien hoe de kinderen reageren
-* Leuk met de lampen die tussen elk level aangaan
-* Nog dingen opplakken? Gaat druk zijn hebben jullie alternatief?
-* Je kijkt niet naar lichtflikker door de felle lamp
-* Filmpje van lichtflikker langer en pas even nadat de lamp brandt
+* Even more sound: catch the right ball with the right color
+* Should you catch the balls or just avoid them?
+* **Place the number of players somewhere?**See how the kids react
+* Fun with the lights that turn on between each level
+* Still gluing things on table? Gonna be busy do you have alternative?
+* You don't look at light flicker because of the bright bulb
+* Movie of light flicker longer and a little while after the lamp is on
 
 ### Feedback Wouter & Koen
-* Voorzie back-up componenten
-* Een haartje of een stofje zorgt rap voor elektrocuteren dus belangrijk
+* back-up components!
 
 ### Feedback Ellen & Griet
-* **Zeggen op jury waarom kusscene en waarom licht, dat was nu niet helemaal duidelijk**
-* Ik weet niet of het goed is slecht is de tijd, waarom niet met medailles werken? Superkusser, megateam
-* meer lijnen in de figuren, U oog meisje als het toe is
-* Veel tijd maar -> verschillende karakters, andere kussers
-* sterretjes rond hoofd, op achtergrond
-* Wow 20/30 + medaille
+* **Saying on jury why kiss scene and why light, that wasn't quite clear now**
+* On the score board I don't know if I have a good or bad time, why not work with medals? Super kisser, mega team
+* Add more lines in the figures
+* If there would be more time -> different characters, different kissers
+* stars around head, on background
+* Wow 20/30 + medal
 
 ### Feedback Frederic
-* Mask tekenen bij countdown
-* Doic rigid software (learning curve, gratis)
+* Draw mask at countdown
+* Doic rigid software (learning curve, free)
 * Rubberhose ($45, easy learning)
-* 1 shot staan & camera dichter
-* 2e shot vanaf midden
-* Close up shot van het gezicht
-* Of oog animatie die open en dicht gaat, mega ingezoomd op haar
-* Explosie met vuurwerk op het einde
-* Meer speken op gevoel & muziek dan puur animatie
-* Achtergrond aan een tafel -> zitten voor een picnic -> alle twee op een stoel -> veel makkelijker om te animeren
-* In het raam van een diner naar binnen kijken -> dan vervaagt de wereld als je inzoomt
-* Intentie bepalen zonder perfecte motion
+* 1 shot standing & camera closer
+* 2nd shot from the middle
+* Close up shot of the face
+* Or eye animation that opens and closes, huge zoom in on the girl
+* Explosion with fireworks at the end
+* Play more on feeling & music than pure animation
+* Background at a table -> sitting for a picnic -> all two on a chair -> much easier to animate
+* Looking in the window of a diner -> then the world blurs as you zoom in
+* Setting intent without perfect motion
 
 
-### Wat we zeker meenemen van de testing
-* Tussen elk level de flikkering pas starten nadat de lamp brandt en de flikkering langer laten duren
-* Zeggen op de jury waarom kus scene en waarom licht
-* Aantal spelers ergens zetten? Zien hoe kinderen reageren
-* Het score bord anders aanpakken
-* Werken met een loader animatie om het spel opnieuw te starten
-* per level andere win animatie?
-* Kus scene anders aanpakken zodat het haalbaar blijft voor te animeren
+### Notes we definitely take into account from testing
+* Between each level start the flicker only after the light is on and make the flicker last longer
+* Say on the jury why kiss scene and why light
+* Put number of players somewhere? See how children react
+* Taking a different approach to the scoreboard
+* Working with a loading animation to restart the game
+* Per level different win animation?
+* Tackle the kiss scene differently so that it remains feasible to animate
 
 
 ***
 # Week 6 ✨
 ## Process
-* Bak is geschilderd
-* Game Animaties zijn af
-* Kusscene is af
+* table has been painted
+* Game Animations are finished
+* Kiss scene is finished
 
 ## Feedback coach
-* Tegen maandag goede template slides voor de proefpresentatie
-* Goed bezig met de bak
-* Graphics op de bak?
+* By Monday good template slides for trial presentation
+* Good work on the table
+* Graphics on the table?
 
 ## Feedback JEF
-* leg tijdens de jury ook goed de koppeling naar de doelgroep
-* Hoelang duurt het spel
-* tekstje en naam voorbereiden voor in het boekje
-* Als er iets misloopt -> back up / resetknop voorzien
-* versiering op de bak?
-* heel enthousiast over de kusscene
+* During the jury, also make a good link to the target group
+* How long will the game take
+* Prepare text and name for JEF
+* If something goes wrong -> back up / reset button provided
+* Decoration on the table?
+* Very enthusiastic about the kissing scene
 
 ## Feedback Expert locket
 ### Feedback Frederic
-* Hulp met parallax effect en camera zoom
-* Posterize time effect van de kusscene halen
-* Bij win/ verlies animatie: een pulse effect, bibberen, shaken, met kruisjes werken 
-* Muziek tijdens het spel? JA!
-* Voor de muziek iets drum & bass achtig, trein die voortduurt, loops...
-* De bak ziet er goed uit
-* Goede ventilatie voorzien voor de bak!
-* Versiering bak? Naam op de bak zetten
+* Help with parallax effect and camera zoom
+* Removing posterize time effect from the kissing scene
+* In win/lose animation: a pulse effect, shaking, shaking, working with crosses 
+* Music during the game? YES!!!
+* For the music something drum & bass like, train continuing, loops....
+* The table looks good
+* Provide ventilation for the table!
+* Decoration table? 
 
 
 ### Feedback Cami
-* Tijdens de jury ook alle deliverables overlopen
-* Code achter de hand hebben als er daarover een vraag wordt gesteld
-* Goals near & next: bv we zijn voor 90% onze goals gehaald, dit zijn onze volgende doelen
-* Test met audience ook heel belangrijk dat dat terug komt tijdens de jury
-* Behance kan je tonen op de jury, kijk eens naar het voorbeeld van bravo in de presentatie
-* 40 mensen uit het werkveld komen er naar de jury 
+* Go over all the deliverables during the jury
+* Set up the code in case there are questions about it
+* Goals near & next: e.g. we achieved 90% of our goals, these are our next goals.
+* Test with audience also very important that that comes back during the jury
+* Behance can be shown to the jury, look at the example of Bavo in the presentation
+* 40 people from the field come to the jury 
 
 ***
-Niet in je vinger boren en buikgriep is ook niet zo handig in de laatste week
+Do not drill into your finger and stomach flu isn't so helpful in the last week either...
 
 
 ***
 # Week 7 ✨
-* Proefpresentatie
-* Alle details + documentatie uitwerken
-* Testing is opgeschoven naar deze week
+* Test presentation
+* Work out all details + documentation
+* Testing has been moved up to this week
 
 ## Feedback proefpresentatie
-* In het begin speelt het karaktertje maar 1 keer af zorg dat het op loop staat
-* Hoop dat kaat meer in dept gaat gaan over development
-* Waarom open frameworks en neit unity
-* Shiftregisters en schematje arduino: toon de iteraties
-* Meer op het proces focussen
-* Wat hebben we uit dat met karton gehaald
-* Waarom die sensoren, we hebben een aantal sensoren bekeken
-* Foto van die 3D print: meer over vertellen, waarom 3D en dan hout
-* Mist meer inhoud
-* Namen en emailadressen op de eerste en laatste slide
+* In the beginning the character only plays once make sure it is on loop
+* Hope kaat will go into more dept about development.
+* Why open frameworks and not unity
+* Shift registers and diagram arduino: show the iterations
+* Focus more on the process
+* What did we get out of that with cardboard
+* Why those sensors, we looked at some sensors
+* Picture of that 3D print: tell more about it, why 3D and then wood
+* Lacks more content
+* Names and email addresses on the first and last slide
+
+## Insights test moment with kids
+* They liked the game (they wanted to play again)
+* Sticks needs to be a bit more solid
+* A bit more explanation before the different levels would be better (ex: "watch out, the light fades out!")
+* More difference between the different levels
+* Kissing scene would also be better projected on the table 

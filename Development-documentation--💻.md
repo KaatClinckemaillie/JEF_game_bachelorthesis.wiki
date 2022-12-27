@@ -2,10 +2,12 @@
 
 ## Week 1
 ### Tech analyse
-* projection mapping
+* projection
 * position tracking of the sticks
 * game development
 * control lightbulbs (Arduino)
+* ledstrip
+* buttons
 
 ### Inspiration
 https://www.instructables.com/Interactive-Pong-Table/
@@ -39,6 +41,11 @@ https://www.gastage.com/fabrics/projection-fabrics
 ### Position tracking
 
 #### Possibilities
+* AI + camera 
+* Ultrasonic sensors
+* IR
+* LIDAR
+* [(download the document with the various considerations here)](https://github.com/KaatClinckemaillie/bachelorthesis/files/10308253/tech-analyse.pdf)
 
 
 #### Ultrasonic Sensors
@@ -58,9 +65,9 @@ HRLV-ShortRange-EZ4T ![Picture 3](https://user-images.githubusercontent.com/9097
 
 
 **Prototype cardboard with Ultrasonic Sensor HY-SRF05**  
-* De sensoren werken snel genoeg
-* Bij mijn eerste versie zaten de stokken te dicht bij elkaar, waardoor de metingen verstoord werden op verdere afstanden (de linker stok mat bijvoorbeeld ook het poppetje van de rechterstok, als die dichter stond)
-* Bij een afstand van 11 cm, werd er niets verstoord en werkten de sensoren goed
+* Sensors are fast enough
+* In my first version, the sticks were too close to each other, which distorted the measurements at further distances (for example, the left stick also measured the puppet of the right stick)
+* At a distance of 11 cm, nothing was disturbed and the sensors worked well
   
 
 <img height="250" alt="cardboard prototype step 1" src="https://user-images.githubusercontent.com/90979031/203043969-0ef49628-0429-493d-89d5-5e025a56509f.png">
@@ -78,7 +85,7 @@ JS best option? Extra library?
 * 3 different levels
 * first time needs to have some information / instruction
 * restart / stop button, skip button (video)
-* 3 (or 5) different levels
+* 3 different play modes (hard medium easy)
 
 
 ## Week 3

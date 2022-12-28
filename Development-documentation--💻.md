@@ -68,6 +68,7 @@ HRLV-ShortRange-EZ4T ![Picture 3](https://user-images.githubusercontent.com/9097
 * Sensors are fast enough
 * In my first version, the sticks were too close to each other, which distorted the measurements at further distances (for example, the left stick also measured the puppet of the right stick)
 * At a distance of 11 cm, nothing was disturbed and the sensors worked well
+* (this test was with only 2 sensors)
   
 
 <img height="250" alt="cardboard prototype step 1" src="https://user-images.githubusercontent.com/90979031/203043969-0ef49628-0429-493d-89d5-5e025a56509f.png">
@@ -89,59 +90,75 @@ JS best option? Extra library?
 
 
 ## Week 3
+* I compared the different possibilities for game development ([see document](https://github.com/KaatClinckemaillie/bachelorthesis/files/10313283/vergelijking.openframeworks.pdf))
 * I experimented with OpenFrameworks and game development in c++.  
-* I also compared the different OpenFrameworks with ...... (see document)
 * I tested position tracking with 4 ultrasonic sensors
 * Test communication Arduino and OF
 * Technical analyses soccer table
+* Test lightbulbs with relais module
 * Game structure
+* Controlling 2 windows with 1 app
 
-Structuur game:
-1. Introductie
->  Video screen: after input, start intro video  
->  Game screen: make sure focus is on video screen, light up skip button
+### Structuur game:
+1. Introduction
+>  Video screen: after input (pick level), start intro video  
+>  Game screen: make sure focus is on video screen, light up skip button after input pick level
 2. Start
 >  Video screen: lights out, black screen  
->  Game screen: let users pick leven, light up level buttons
+>  Game screen: intro video lightman + countdown + start game
 3. Game
 >  Video screen: after each level, different video  
 >  Game screen: game with three levels (after each, light bulb lights up)
 4. End
->  Video screen: show end video  
+>  Video screen: show end video + scoreboard 
 >  Game screen: message Congrats!
 
-links: ...  
-Test met 4 sensoren:
-zolang de sensoren ver genoeg uit elkaar staan, blijven ze goed werken, ook op langere afstand. 
+### Test with 4 ultrasonic sensors:
+As long as the sensors are far enough from each other, they will continue to work well, even at longer distances.
 
-De lightbulbs met relais module:
-We willen graag grote lampen gebruiken wanneer er een nieuw level bereikt wordt. Die moeten aangesloten worden op netstroom, dus hebben we een relais module nodig.
-(filmpje / foto aansluiten relais module)
-
+### Lightbulbs with relais module:
+We would like to use large lights when a new level is reached. These need to be connected to mains power, so we needed a relay module.  
+https://user-images.githubusercontent.com/90979031/209791635-bf1575f8-16e8-4923-9502-240c3f595512.MOV
 
 
-Voetbal tafel gekocht die niet stevig was, makkelijk om uit elkaar te halen, maar is te klein EN niet stevig genoeg.
-Dus besloten om toch zelf een volledige tafel te bouwen. Zal uiteindelijk werk en kosten besparen. 
-Want een stevige voetbal tafel is heel duur.
+### Research soccer table:
+We bought a soccer table second hand, to investigate the possibilities of converting a table like this. A strong table is far too expensive and difficult to disassemble, and a cheap smaller table is easy to disassemble, but not strong enough. It would cost us more work and money to rebuild a table, instead of making a new one. So we decided to build a complete table ourselves. The small table helped a lot to know what we all need to take into account.
+* All the sticks need to be like the 'keeper stick', it needs to have a range that goes over the whole playground
+* We need to make / find telescopic sticks
+* Because we will use telescopic sticks, we need two different types of holes, (a larger hole for the largest diameter of the stick, a smaller hole for the smallest diameter of the stick)
+ 
+
+<img height="250" alt="soccer table frame" src="https://user-images.githubusercontent.com/90979031/209791978-eeee98b1-25f1-43e5-a0a5-417bee0f1d4b.jpg">
+
+<img height="250" alt="Detail sticks" src="https://user-images.githubusercontent.com/90979031/209791916-e449ca15-637c-499c-a0c9-9f77580d16bb.jpg">
+
+<img height="250" alt="Detail stick" src="https://user-images.githubusercontent.com/90979031/209792078-8acdee97-d6d2-4ee7-aebe-ca3abbdc1a01.png">
 
 
-
+### add two windows to app
+<img height="300" alt="2 windows" src="https://user-images.githubusercontent.com/90979031/209793922-f9d2d0ce-b7fb-429f-9d44-9a9a41f7ad5d.png">
 
 ## Week 4
-experiment throw lens
+* experiment throw lens
+* communication 4 sensors Arduino and OF
+* play video in OF + communication between different windows
+* tech stack soccer table
 
+
+### Communication 4 sensors + OF
 Vorige week was het gelukt om de waarde van 1 sensor (Arduino) door te sturen naar de OF applicatie. De 4 sensoren samen versturen was een moeilijkere struggle. uiteindelijk is het gelukt door een string door te geven die bestaat uit de 4 waarden van de 4 sensoren.
 
-
+### Video OF 
 * onderzoeken van de verschillende mogelijkheden om video's af te spelen in openFrameworks. 
 
-* een lijst gemaakt waar allemaal rekening mee moet gehouden worden bij het maken van de voetbal tafel:
-** juiste afstand van beamer tot projectiescherm
-** frame moet achteraf in de bak kunnen geplaatst worden
-** de stokken moeten 'telescopisch' zijn en de filmrolletjes moeten over de volledige breedte kunnen rijken
-** er moet ruimte zijn voor de electronica van de Arduino
-** er moet een boordje gefreesd worden voor de plexiplaat
-** deurtje, zodat je makkelijk aan de beamer/ elektronica kunt
+
+### Tech Stack soccer table
+* juiste afstand van beamer tot projectiescherm
+* frame moet achteraf in de bak kunnen geplaatst worden
+* de stokken moeten 'telescopisch' zijn en de filmrolletjes moeten over de volledige breedte kunnen rijken
+* er moet ruimte zijn voor de electronica van de Arduino
+* er moet een boordje gefreesd worden voor de plexiplaat
+* deurtje, zodat je makkelijk aan de beamer/ elektronica kunt
 
 
 

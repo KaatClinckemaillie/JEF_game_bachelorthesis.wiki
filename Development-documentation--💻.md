@@ -90,34 +90,36 @@ JS best option? Extra library?
 
 
 ## Week 3
-* I compared the different possibilities for game development ([see document](https://github.com/KaatClinckemaillie/bachelorthesis/files/10313283/vergelijking.openframeworks.pdf))
-* I experimented with OpenFrameworks and game development in c++.  
-* I tested position tracking with 4 ultrasonic sensors
-* Test communication Arduino and OF
-* Technical analyses soccer table
-* Test lightbulbs with relais module
-* Game structure
-* Controlling 2 windows with 1 app
+> * I compared the different possibilities for game development ([see document](https://github.com/KaatClinckemaillie/bachelorthesis/files/10313283/vergelijking.openframeworks.pdf))
+> * I experimented with OpenFrameworks and game development in c++.  
+> * I tested position tracking with 4 ultrasonic sensors
+> * Test communication Arduino and OF
+> * Technical analyses soccer table
+> * Test lightbulbs with relais module
+> * Game structure
+> * Controlling 2 windows with 1 app
 
 ### Structuur game:
 1. Introduction
->  Video screen: after input (pick level), start intro video  
->  Game screen: make sure focus is on video screen, light up skip button after input pick level
+*  Video screen: after input (pick level), start intro video  
+*  Game screen: make sure focus is on video screen, light up skip button after input pick level
 2. Start
->  Video screen: lights out, black screen  
->  Game screen: intro video lightman + countdown + start game
+* Video screen: lights out, black screen  
+*  Game screen: intro video lightman + countdown + start game
 3. Game
->  Video screen: after each level, different video  
->  Game screen: game with three levels (after each, light bulb lights up)
+*  Video screen: after each level, different video  
+*  Game screen: game with three levels (after each, light bulb lights up)
 4. End
->  Video screen: show end video + scoreboard 
->  Game screen: message Congrats!
+*  Video screen: show end video + scoreboard 
+*  Game screen: message Congrats!
 
 ### Test with 4 ultrasonic sensors:
 As long as the sensors are far enough from each other, they will continue to work well, even at longer distances.
 
 ### Lightbulbs with relais module:
 We would like to use large lights when a new level is reached. These need to be connected to mains power, so we needed a relay module.  
+<img height="300" alt="relais module" src="https://user-images.githubusercontent.com/90979031/209930468-c1d68a6f-203d-4c19-b76d-58a688127453.png">
+
 https://user-images.githubusercontent.com/90979031/209791635-bf1575f8-16e8-4923-9502-240c3f595512.MOV
 
 
@@ -136,77 +138,134 @@ We bought a soccer table second hand, to investigate the possibilities of conver
 
 
 ### add two windows to app
+In openframeworks there are different ways to make multiple windows. I chose to create 2 windows within 1 app.
 <img height="300" alt="2 windows" src="https://user-images.githubusercontent.com/90979031/209793922-f9d2d0ce-b7fb-429f-9d44-9a9a41f7ad5d.png">
 
 ## Week 4
-* experiment throw lens
-* communication 4 sensors Arduino and OF
-* play video in OF + communication between different windows
-* tech stack soccer table
+> * experiment throw lens
+> * communication 4 sensors Arduino and OF
+> * play video in OF + communication between different windows
+> * tech stack soccer table
 
 
 ### Communication 4 sensors + OF
-Vorige week was het gelukt om de waarde van 1 sensor (Arduino) door te sturen naar de OF applicatie. De 4 sensoren samen versturen was een moeilijkere struggle. uiteindelijk is het gelukt door een string door te geven die bestaat uit de 4 waarden van de 4 sensoren.
+Last week I managed to send the value of 1 sensor (Arduino) to the OF application. Sending the 4 sensors together was a harder struggle. I finally succeeded by passing a string consisting of the 4 values of the 4 sensors to the OF app.
 
-### Video OF 
-* onderzoeken van de verschillende mogelijkheden om video's af te spelen in openFrameworks. 
-
+### Video's in OF
+I added some 'test' video's to the game. Via the link below, you can see a demo of the game with the prototype.  
+https://user-images.githubusercontent.com/90979031/209927956-61bdd3ba-8a22-4ebf-9cdb-3063970ac2ac.mov
 
 ### Tech Stack soccer table
-* juiste afstand van beamer tot projectiescherm
-* frame moet achteraf in de bak kunnen geplaatst worden
-* de stokken moeten 'telescopisch' zijn en de filmrolletjes moeten over de volledige breedte kunnen rijken
-* er moet ruimte zijn voor de electronica van de Arduino
-* er moet een boordje gefreesd worden voor de plexiplaat
-* deurtje, zodat je makkelijk aan de beamer/ elektronica kunt
+* Distance from beamer to projection screen (80cm)
+* Frame must be able to be placed in the table afterwards
+* the sticks must be 'telescopic' and the film rolls must be able to reach the full width
+* There must be room for the electronics of the Arduino
+* A border must be milled for the plexi plate.
+* a door, so that you can easily reach the projector/electronics
 
 
 
 ## Week 5
-* gaan shoppen voor de stokken voor de tafel => ikea gordijn stokken <3
-* Research ledstrip: 5v adapter voor nodig
-* Tafel goed uitgetekend, zodat het zaterdag makkelijker kan gemaakt worden
+> * Bought sticks for the table
+> * Research + try out ledstrip
+> * Problem: too few pins on Arduino
+> * Make a good drawing of the table
+> * Building the table
+ 
+
+### Table sticks
+We wanted telescopic sticks. In the Ikea we found curtain poles, these have a good sliding system, are black and at the back you can attach a 'stop'.  
+
+<img height="300" alt="curtain poles" src="https://user-images.githubusercontent.com/90979031/209929817-62424df8-aaaf-4857-8227-f2c9e355b388.png">
+<img height="300" alt="image" src="https://user-images.githubusercontent.com/90979031/209930165-16fa73f1-db13-48a1-a0f7-6b73854b47dc.png">
 
 
-ledstrip uitproberen en aansluiten + implementeren in de code
 
-Probleem: Nu werken al de componenten afzonderlijk, maar het zijn er te veel om op 1 arduino aan te sluiten
+### Ledstrip
+I added a 5V adapter to the ledstrip and used the FastLED library.  
+<img height="300" alt="ledstrip" src="https://user-images.githubusercontent.com/90979031/209928697-ca0aef62-b953-4cc4-b002-9beb7f1aed47.png">  
 
-Oplossing:
-Heel veel arduino componenten, en maar 1 arduino. Eerst wouden we dus twee arduino's gebruiken, maar na feedback bij Wouter, kregen we de tip om shift registers te proberen.
-Na wat opzoekwerk, besloten we dat dit idd een veel makkelijkere manier zal zijn.
-de shift register heeft 3 pinnen op de arduino nodig, en geeft je vervolgens 8 extra output pinnen.
 
-De shiftregister geeft je enkel extra inputs, maar aangezien we 4 knoppen hebben en 4 sensoren hebben we 8 input pinnen, dus 1 shift register ging niet voldoende zijn
+### Problem: too few digital pins on Arduino
+All the components work separately, but there are too many to connect on 1 arduino. I needed 20 digital pins, but the Arduino micro pro has only 12 digital pins.     
+ * Relais modules: 3 digital pins (output)
+ * Leds in buttons: 4 digital pins (output)
+ * buttons (zipper): 4 digital pins (input)
+ * Ultrasonic sensors: 8 digital pins (4 output & 4 input)
+ * Ledstrip: 1 digital pin (output)
 
-(schets hoe het eerst was)
+
+First I was planning to use a second Arduino. This was not a good idea, as something can quickly go wrong as soon as 1 arduino is not connected properly. I got a tip from Wouter to use a shift register.   
+
+The 74HC595 shift register needs 3 digital pins and gives you 8 extra output pins. It's also better to place a capacitor between de latchPin and 5V.
+<img width="385" alt="image" src="https://user-images.githubusercontent.com/90979031/209932511-027945e7-f086-4892-bb19-0b7212d39679.png">
+
+I connected the 4 outputs of the ultrasonic sensors and the 4 leds to the 74HC595 shift register, but I still had too few pins. After some research I found that there are also shift registers that give you extra input pins, which would be handy for the buttons and the input pins of the sensors. 
+<img height="600" alt="first circuit" src="https://user-images.githubusercontent.com/90979031/209940778-05591727-97ac-463d-a337-5f95a83eac9b.jpg">
+
+
+
+
+### Sketching + building the table
+
+<img height="600" alt="table real size" src="https://user-images.githubusercontent.com/90979031/209935040-b0c80eca-87e8-48fd-b8a9-df04551b6f8c.jpg">
+<img height="600" alt="sketch table" src="https://user-images.githubusercontent.com/90979031/209935325-c3ecaca5-5c33-402e-a516-47c29568c841.png">
+
+<img height="500" alt="sketch table atelier" src="https://user-images.githubusercontent.com/90979031/209935695-6b568543-c9e5-4aa8-b294-700270ddf134.jpg">
+
+<img height="500" alt="building table" src="https://user-images.githubusercontent.com/90979031/209935688-ae163f47-97d3-4988-af53-e4e58af7efb6.jpg">
 
 
 ## Week 6
-Er bestaan ook shift registers die je extra input pinnen geven, maar daarna vond ik een betere manier. Een manier zodat je maar 1 arduino en 1 shift register nodig had. 
-In plaats van de 4 knoppen op 4 aparte pinnen aan te sluiten, kun je de knoppen ook allemaal samen op 1 analoge pin aansluiten met behulp van weerstanden. 
-Hierdoor hebben we voldoende pinnen om de lightbulbs, knoppen, ledlampjes, ledstrip en sensoren aan te sluiten.
-Uiteindelijke schema:
+> * connect all components to 1 Arduino
+> * soldering the components
+
+
+### All components to 1 Arduino
+I found another solution to combine all the components on 1 Arduino. Instead of using two shift registers, I use one shift register for extra output pins and a put all the buttons on 1 analog pin. See the image below for the final 'circuit'.  
+<img height="600" alt="final circuit" src="https://user-images.githubusercontent.com/90979031/209940892-136154a7-1a31-44b0-84e5-8e9066deca42.jpeg">
 
 
 
-Voor het solderen hebben we gebruik gemaakt van .... (de componenten)
-
-
-
+### Soldering
+<img height="600" alt="soldering" src="https://user-images.githubusercontent.com/90979031/209938114-1b6bc07c-7559-489e-ad49-659fceccd49d.jpg">
 
 ## Week 7
-* Al het soldeerwerk aansluiten in de tafel. ervoor gezorgd dat de componenten makkelijk vervangen kunnen worden indien nodig. Nu ziet het er nog wat chaotisch uit. in de toekomst zal ik de kabels wat meer ordenen, zodat het overzichtelijker is voor anderen.
+> * Connecting all the soldered components into the table
+> * Placed beamer
+> * Tested the game
+> * Goals
+> * Having the stomach flu
 
-* de beamer plaatsen
-* het spel testen:
 
-* fouten die nog opgelost moeten worden in de toekomst:
-** zodra er een fout gebeurt in de communicatie tussen arduino en openframeworks, stopt de applicatie met zoeken naar nieuwe waarden voor de sensoren. Er moet dus nog een manier gezocht worden zodat de app vanzelf weer probeert verbinding te maken.
-** de ballen botsen nu niet mooi tegen de rand van het frame, posities moeten nog klein beetje aangepast worden.
-** er voor zorgen dat de bal minder flikkert, door het te laten transformeren van het ene naar het andere punt, in plaats van de positie telkens volledig te updaten
+### Added components to the table
+Now everything is connected so that broken components can be easily replaced. It is still a bit chaotic though, so in the future this should definitely be more organized.
+
+
+### Tested the game: some bugs
+ * As soon as an error occurs in the communication between Arduino and openFrameworks, the application stops searching for new values for the sensors. So a way needs to be found so that the app automatically tries to reconnect.
+ * The balls are not bouncing nicely against the edge of the frame, positions need a little tweaking.
+ * The sensors are still a bit too close to each other, causing the balls to glitch.
+ * Adding easing transition to the balls
+
+
+### Goals
+#### Near:
+ * Fix bugs
+ * Add hard reset button for JEF
+ * Organize all the electronics
+
+#### Future:
+ * More difference between different levels
+ * Make the sticks more solid
+
 
 
 
 
 # End result
+<img height="400" alt="image" src="https://user-images.githubusercontent.com/90979031/209941781-dce15b6a-17ac-4de0-b5e7-b33e726192b4.png">
+<img height="400" alt="image" src="https://user-images.githubusercontent.com/90979031/209941804-23919545-4dca-4628-907a-efd68122050b.png">
+<img height="400" alt="image" src="https://user-images.githubusercontent.com/90979031/209941841-31ae7c19-3303-44ce-a465-62799d3e1ebb.png">
+<img height="400"" alt="image" src="https://user-images.githubusercontent.com/90979031/209941870-7c86cb2b-0efd-406d-8523-50728ed03a95.png">
+

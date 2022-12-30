@@ -174,7 +174,7 @@ https://user-images.githubusercontent.com/90979031/209927956-61bdd3ba-8a22-4ebf-
  
 
 ### Table sticks
-We wanted telescopic sticks. In the Ikea we found curtain poles, these have a good sliding system, are black and at the back you can attach a 'stop'.  
+We wanted telescopic sticks. In the Ikea we found curtain poles, these have a good sliding system, are black and at the back you can attach a 'stop'. for the handles, we bought bike handles in Decathlon.
 
 <img height="300" alt="curtain poles" src="https://user-images.githubusercontent.com/90979031/209929817-62424df8-aaaf-4857-8227-f2c9e355b388.png">
 <img height="300" alt="image" src="https://user-images.githubusercontent.com/90979031/209930165-16fa73f1-db13-48a1-a0f7-6b73854b47dc.png">
@@ -236,6 +236,7 @@ I found another solution to combine all the components on 1 Arduino. Instead of 
 > * Tested the game
 > * Goals
 > * Having the stomach flu
+> * Placed plexi plate (so children can not touch the sensors or the projection screen)
 
 
 ### Added components to the table

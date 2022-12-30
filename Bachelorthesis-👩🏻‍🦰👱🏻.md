@@ -19,4 +19,4 @@ Silke
 [Toggl_Track_summary_report_2022-11-07_2022-12-30.pdf](https://github.com/KaatClinckemaillie/bachelorthesis/files/10324791/Toggl_Track_summary_report_2022-11-07_2022-12-30.pdf)
   
 Kaat  
-
+[Toggl_Track_summary_report_2022-11-07_2022-12-30-3.pdf](https://github.com/KaatClinckemaillie/bachelorthesis/files/10324913/Toggl_Track_summary_report_2022-11-07_2022-12-30-3.pdf)

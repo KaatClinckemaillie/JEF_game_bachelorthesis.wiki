@@ -160,8 +160,16 @@ New version
 <img width="300" alt="Screenshot 2022-12-30 at 14 11 19" src="https://user-images.githubusercontent.com/91378430/210073729-c8d7f2fd-26c0-43d1-9ad6-2d22621e6a05.png">
 <img width="300" alt="Screenshot 2022-12-30 at 14 11 25" src="https://user-images.githubusercontent.com/91378430/210073752-0a2a244f-3e3b-4c50-9f10-beed9c22b9da.png">
 <img width="300" alt="Screenshot 2022-12-30 at 14 11 32" src="https://user-images.githubusercontent.com/91378430/210073763-ca1a80f1-bd88-48e9-af04-70e16e4a914f.png">
-
-
+  
+**Testing with target group**  
+* Kids loved the game
+* Dividing attention between screen and projection is hard
+* The sticks need to be firmer and smoother
+* Parents enjoyed the kissing scene
+* Gameplay is clear
+  
+**Future improvements**  
+<img width="838" alt="Screenshot 2022-12-30 at 14 14 40" src="https://user-images.githubusercontent.com/91378430/210073968-faa5cd28-4e06-418e-8cce-4c5af118d278.png">
 
 
 # End result

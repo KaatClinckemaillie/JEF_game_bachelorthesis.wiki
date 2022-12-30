@@ -153,6 +153,15 @@ New version
 * Test presentation
 * Working out all details + documentation
 * Testing has been moved up to this week
+* Decoration installation
+* Behance page
+  
+**Decoration table**  
+<img width="300" alt="Screenshot 2022-12-30 at 14 11 19" src="https://user-images.githubusercontent.com/91378430/210073729-c8d7f2fd-26c0-43d1-9ad6-2d22621e6a05.png">
+<img width="300" alt="Screenshot 2022-12-30 at 14 11 25" src="https://user-images.githubusercontent.com/91378430/210073752-0a2a244f-3e3b-4c50-9f10-beed9c22b9da.png">
+<img width="300" alt="Screenshot 2022-12-30 at 14 11 32" src="https://user-images.githubusercontent.com/91378430/210073763-ca1a80f1-bd88-48e9-af04-70e16e4a914f.png">
+
+
 
 
 # End result

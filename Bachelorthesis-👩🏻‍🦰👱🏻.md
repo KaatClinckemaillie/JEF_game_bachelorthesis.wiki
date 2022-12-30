@@ -12,7 +12,7 @@ Wouter Verweirder - coach
 
 
 ## Behance page
-[Link naar Behance page](https://www.behance.net/gallery/160152789/JEF-medialab-De-lumineuze-lichtbak)
+[Link to Behance page](https://www.behance.net/gallery/160152789/JEF-medialab-De-lumineuze-lichtbak)
   
 ## Timesheets
 Silke  

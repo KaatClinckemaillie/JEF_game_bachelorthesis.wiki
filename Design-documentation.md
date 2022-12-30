@@ -156,5 +156,4 @@ New version
 
 
 # End result
-view Behance 
-link naar Behance toevoegen 
+[Link to Behance](https://www.behance.net/gallery/160152789/JEF-medialab-De-lumineuze-lichtbak)

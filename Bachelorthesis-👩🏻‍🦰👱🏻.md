@@ -11,4 +11,12 @@ Kaat - development focus <br>
 Wouter Verweirder - coach
 
 
+## Behance page
+[Link naar Behance page](https://www.behance.net/gallery/160152789/JEF-medialab-De-lumineuze-lichtbak)
+  
 ## Timesheets
+Silke  
+[Toggl_Track_summary_report_2022-11-07_2022-12-30.pdf](https://github.com/KaatClinckemaillie/bachelorthesis/files/10324791/Toggl_Track_summary_report_2022-11-07_2022-12-30.pdf)
+  
+Kaat  
+
